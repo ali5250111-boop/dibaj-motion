@@ -1,0 +1,70 @@
+================================================================================
+SALLA PARTNERS THEME SUBMISSION SHEET — ثيم «ديباج» (Dibaj)
+================================================================================
+
+1. THEME IDENTITY
+- Name (AR): ديباج
+- Name (EN): Dibaj
+- Version: 1.0.0
+- Category / Niche: الأزياء والعباءات الفاخرة (Fashion & Abayas)
+- Price: 500 SAR (بدون خصم / No discount)
+- Developer / Copyright: Ali Al-Qarni
+- Support Email: ali5250111@gmail.com
+- Public Usage Guide / Help URL: https://ali5250111-boop.github.io/dibaj-salla-guide/
+- GitHub Repository: https://github.com/ali5250111-boop/dibaj-motion
+- Git Branch: master
+
+2. SHORT DESCRIPTION (AR)
+ثيم «ديباج» الفاخر لمتاجر الأزياء والعباءات والجلابيات على منصة سلة — يجمع بين فيديو الواجهة الواقعي وهوية لونية عالية التباين و١١ قسمًا متخصصًا مرتبطة تلقائيًا بمنتجات وتصنيفات متجرك الحقيقية دون تكرار.
+
+3. SHORT DESCRIPTION (EN)
+Dibaj is a luxury fashion and abayas theme for Salla — featuring a realistic runway hero video, contrast-locked mulberry charcoal & silk ivory palette, and 11 bespoke sections bound directly to real store products and categories without duplication.
+
+4. LONG DESCRIPTION (AR)
+صُمّم ثيم «ديباج» خصيصًا لمتاجر العباءات والأزياء النسائية والجلابيات على منصة سلة ليمنح علامتكِ التجارية حضورًا بصريًا فاخرًا وتجربة تسوّق سلسة على الجوال وسطح المكتب.
+
+أبرز المزايا:
+• فيديو واجهة سينمائي واقعي للأزياء والعباءات مع طبقة تباين مدروسة لضمان وضوح العناوين والأزرار، مع إمكانية التبديل لصورة ثابتة من إعدادات الثيم.
+• هوية لونية عالية التباين (الأرجواني الفحمي #2B1B24 مع العاجي الحريري #F7F4EF والذهبي الشامبين #B8935A) تمنع تداخل الألوان الفاتحة وتضمن قراءة مريحة لجميع الأزرار والبطاقات.
+• ١١ قسمًا متخصصًا للأزياء والعباءات قابلة للتخصيص والسحب والإفلات: الهيرو السينمائي، أقسام الأزياء، مجموعة الموسم، حكاية النسيج، تصفية حسب القماش، تفاصيل القطعة، إطلالات المناسبات، تنسيق الإطلالة الكاملة، مقياس الثقل والانسيابية، دليل المقاسات والعناية، وضمانات المتجر.
+• ربط مباشر بمنتجات وتصنيفات متجرك الحقيقية فقط بدون أي منتجات وهمية، مع آلية ذكية لمنع تكرار المنتجات بين قسم «مجموعة الموسم» وقسم «تسوّقي حسب القماش».
+• تجربة صفحة منتج متقنة: محدد كمية وزر إضافة للسلة متناسقان، أزرار مشاركة ومفضلة نظيفة بدون حدود مزدوجة، لوحة تفاصيل القماش والتصميم وتغليف الهدايا، وتنقية كاملة للبيانات الوصفية.
+• التزام كامل بخط المتجر في سلة وفوتر أنيق يعرض اسم متجرك الرسمي وروابطك المهمة بدون أي نصوص تجريبية.
+
+5. LONG DESCRIPTION (EN)
+Dibaj is crafted specifically for luxury fashion, abaya, and couture boutiques on Salla, combining editorial elegance with a fast, conversion-focused shopping experience across mobile and desktop.
+
+Key Highlights:
+• Realistic runway hero video with a high-contrast dark scrim for crystal-clear typography and CTAs, easily switchable to a static image in Theme Settings.
+• Contrast-locked luxury palette (Deep Mulberry Charcoal #2B1B24, Warm Silk Ivory #F7F4EF, Champagne Gold #B8935A) ensuring buttons, badges, and announcement bars remain crisp and legible.
+• 11 dedicated drag-and-drop fashion sections: Cinema Hero, Categories, Season Collection, Atelier Fabric Story, Interactive Fabric Filter, Piece Spotlight, Occasions Guide, Complete Look Builder, Drape & Weight Meter, Size & Care Guide, and Store Promises.
+• Bound exclusively to your store's real products and categories, with smart home-page deduplication so Season Collection and Fabric Filter never repeat the same cards.
+• Polished product page with aligned add-to-cart & quantity stepper, clean wishlist/share actions, fabric/cut/care profile panel, gift wrapping highlight, and sanitized product metadata.
+• Respects Salla's store font (--font-main) across badges and metadata, with a clean merchant-branded footer.
+
+6. FEATURES LIST (AR)
+- فيديو هيرو واقعي متجاوب لسطح المكتب والجوال
+- ١١ قسمًا متخصصًا للأزياء والعباءات قابلة للسحب والإفلات
+- منع تلقائي لتكرار المنتجات بين أقسام الصفحة الرئيسية
+- هوية لونية عالية التباين مضمونة الوضوح في جميع الأزرار والبطاقات
+- ٣ تصاميم للهيدر + ٣ تصاميم للفوتر + شريط إعلانات علوي قابل للتخصيص
+- لوحة تفاصيل القماش والتصميم وتغليف الهدايا في صفحة المنتج
+- ربط تلقائي بمنتجات وتصنيفات المتجر الحقيقية
+- دعم كامل للغة العربية (RTL) والإنجليزية (LTR) وتجاوب كامل مع الجوال
+
+7. CHANGELOG (v1.0.0)
+الإصدار 1.0.0:
+- الإطلاق الأول لثيم «ديباج» للأزياء والعباءات الفاخرة على محرك Twilight React.
+- فيديو هيرو واقعي مع طبقة تباين عالية الوضوح، وهوية لونية مقفلة التباين (#2B1B24 / #F7F4EF / #B8935A).
+- ١١ قسمًا متخصصًا مرتبطة بالكامل بكتالوج وتصنيفات المتجر الحقيقية مع منع تكرار المنتجات في الصفحة الرئيسية.
+- تطبيق كامل لمعايير جودة وتجربة المستخدم في سلة (تناسق محدد الكمية، أزرار المشاركة والمفضلة، تنقية البيانات الوصفية، الالتزام بخط المتجر، وفوتر نظيف).
+- دليل استخدام عام ومنشور باللغتين العربية والإنجليزية.
+
+8. ASSETS CHECKLIST (ALL IN /workspace/salla/dibaj-motion/store-assets/)
+- mockup-1-hero.png (1600x1200) — الواجهة الرئيسية وفيديو الهيرو (سطح المكتب + الجوال)
+- mockup-2-collection.png (1600x1200) — مجموعة الموسم وبطاقات المنتجات
+- mockup-3-sections.png (1600x1200) — الأقسام المتخصصة (حكاية النسيج، التصفية حسب القماش، مقياس الانسيابية)
+- mockup-4-product.png (1600x1200) — صفحة المنتج وتفاصيل القماش والمقاسات وتغليف الهدايا
+- logo.png (512x512) — شعار الثيم
+- cover.png (1600x900) — صورة الغلاف الترويجية
+- demo-products.csv & demo-products.json — ١٢ منتجًا جاهزًا للاستيراد في المتجر التجريبي عبر ٦ تصنيفات
