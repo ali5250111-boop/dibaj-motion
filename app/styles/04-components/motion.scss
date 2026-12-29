@@ -1,0 +1,21 @@
+/* وقار للعطور motion: slow, elegant, gold — sections rise softly, perfume cards tilt a
+   little with a warm gold sheen, hero and oud-story photos drift, incense smoke rises.
+   Everything is off for prefers-reduced-motion and when the merchant turns motion off. */
+.m-scope{display:contents}
+.m-root{display:contents;--m-ease:cubic-bezier(.22,.61,.36,1)}
+.m-on .m-reveal{transition:opacity 1.2s var(--m-ease),transform 1.2s var(--m-ease)}
+.m-on .m-reveal:not(.is-in){opacity:0;transform:translateY(calc(32px * var(--m-k,1)))}
+/* cards and tiles rise one after another */
+.m-on .m-reveal :is(.pf-card,.pf-family,.pf-promise li){transition:opacity .9s var(--m-ease),transform .9s var(--m-ease)}
+.m-on .m-reveal:not(.is-in) :is(.pf-card,.pf-family,.pf-promise li){opacity:0;transform:translateY(24px)}
+@for $i from 1 through 8{.m-on .m-reveal.is-in :is(.pf-card,.pf-family,.pf-promise li):nth-child(#{$i}){transition-delay:#{$i * 90}ms}}
+/* parallax: photos drift slower than the page */
+.m-on :is(.pf-hero__media,.pf-story__media) img{transform:translate3d(0,calc(var(--py,0) * 36px * var(--m-k,1)),0);will-change:transform}
+.m-on .pf-hero__copy{animation:wq-rise 1.4s var(--m-ease) .15s both}
+@keyframes wq-rise{from{opacity:0;translate:0 22px}}
+/* soft 3D tilt + gold sheen */
+.m-on .tilt{transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-style:preserve-3d;transition:transform .9s var(--m-ease)}
+.m-on .tilt::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;border-radius:inherit;opacity:0;transition:opacity .6s;
+  background:radial-gradient(circle at var(--mx,50%) var(--my,30%),rgba(232,196,120,.32),rgba(184,135,59,.1) 30%,transparent 55%);mix-blend-mode:soft-light}
+.m-on .tilt:hover::after{opacity:1}
+@media (prefers-reduced-motion:reduce){.m-reveal,.m-reveal *,.tilt,.pf-hero__copy{animation:none!important;transition:none!important;opacity:1!important;transform:none!important}}

@@ -1,0 +1,3333 @@
+{
+    "name": {
+        "ar": "ديباج",
+        "en": "Dibaj"
+    },
+    "repository": "https://github.com/ali5250111-boop/dibaj-motion",
+    "author_email": "ali5250111@gmail.com",
+    "support_url": "https://ali5250111-boop.github.io/dibaj-salla-guide/",
+    "description": {
+        "ar": "ثيم «ديباج» الفاخر لمتاجر الأزياء والعباءات والجلابيات على منصة سلة — يجمع بين فيديو الواجهة الواقعي وهوية لونية عالية التباين و١١ قسمًا متخصصًا مرتبطة تلقائيًا بمنتجات وتصنيفات متجرك الحقيقية دون تكرار.",
+        "en": "Dibaj is a luxury fashion and abayas theme for Salla — featuring a realistic runway hero video, high-contrast mulberry charcoal & silk ivory palette, and 11 dedicated sections bound directly to real store products and categories without duplication."
+    },
+    "features": [
+        "mega-menu",
+        "fonts",
+        "color",
+        "breadcrumb",
+        "unite-cards-height",
+        "component-featured-products",
+        "component-fixed-banner",
+        "component-fixed-products",
+        "component-products-slider",
+        "component-photos-slider",
+        "component-parallax-background",
+        "component-testimonials",
+        "component-square-photos",
+        "component-store-features",
+        "component-youtube",
+        "menu-images",
+        "filters"
+    ],
+    "settings": [
+        {
+            "id": "dibaj_accent_color",
+            "key": "4a83d5ac-38b4-4e64-8179-3e9d3ccfe34e",
+            "type": "string",
+            "format": "color",
+            "label": "لون الإبراز (الذهبي)",
+            "value": "#b8935a"
+        },
+        {
+            "id": "dibaj_header_layout",
+            "key": "28a88937-24e4-56e6-840c-be35a5b70d77",
+            "type": "items",
+            "format": "dropdown-list",
+            "label": "تصميم الهيدر",
+            "options": [
+                {
+                    "label": "أتيليه: الشعار في البداية والقائمة في السطر (افتراضي)",
+                    "value": "atelier",
+                    "key": "bd9bb152-14db-5854-9018-bb1d031661a2"
+                },
+                {
+                    "label": "بوتيك: سطران مع شريط بحث",
+                    "value": "boutique",
+                    "key": "8252b494-2ed2-563d-b556-ca635ba5b102"
+                },
+                {
+                    "label": "بسيط: قائمة جانبية",
+                    "value": "minimal",
+                    "key": "42ede607-5cca-5945-ae37-b76e489d1757"
+                }
+            ],
+            "value": "atelier",
+            "selected": [
+                {
+                    "label": "أتيليه: الشعار في البداية والقائمة في السطر (افتراضي)",
+                    "value": "atelier"
+                }
+            ]
+        },
+        {
+            "id": "dibaj_header_tone",
+            "key": "a7ee776e-e0d5-50f3-962b-fa26dac9107b",
+            "type": "items",
+            "format": "dropdown-list",
+            "label": "طابع الهيدر",
+            "options": [
+                {
+                    "label": "عاجي",
+                    "value": "ivory",
+                    "key": "e021b48b-d224-5b09-bf89-04ac46e1865e"
+                },
+                {
+                    "label": "رملي",
+                    "value": "sand",
+                    "key": "1f0bc53c-fe28-5d33-afd3-2a5f8e48d34c"
+                },
+                {
+                    "label": "بني العباءات",
+                    "value": "oud",
+                    "key": "caeb8e14-11e5-52e8-882e-3fab54406d8f"
+                }
+            ],
+            "value": "ivory",
+            "selected": [
+                {
+                    "label": "عاجي",
+                    "value": "ivory"
+                }
+            ]
+        },
+        {
+            "id": "dibaj_header_cta",
+            "key": "0709976a-255f-58f7-bdab-b10f1f0b92eb",
+            "type": "boolean",
+            "format": "switch",
+            "label": "زر «اكتشفي التشكيلة» في الهيدر",
+            "value": true,
+            "selected": true
+        },
+        {
+            "id": "dibaj_header_cta_text",
+            "key": "9403075c-4b36-5851-ab95-222bf282fd39",
+            "type": "string",
+            "format": "text",
+            "label": "نص زر الهيدر",
+            "value": "اكتشفي التشكيلة"
+        },
+        {
+            "id": "dibaj_header_cta_url",
+            "key": "e4907bfe-4b8f-5e5a-83b4-9759ddae74c7",
+            "type": "string",
+            "format": "text",
+            "label": "رابط زر الهيدر",
+            "value": "/#dibaj-categories"
+        },
+        {
+            "id": "dibaj_announce_style",
+            "key": "a0765f1c-27e9-54c1-b7fc-9baff0f27b7a",
+            "type": "items",
+            "format": "dropdown-list",
+            "label": "شكل شريط الإعلان (لعدة رسائل افصل بينها بخط عمودي)",
+            "options": [
+                {
+                    "label": "شريط رملي",
+                    "value": "ribbon",
+                    "key": "8e0af27d-eb94-57db-adf3-bac406c8c862"
+                },
+                {
+                    "label": "شريط بني",
+                    "value": "oud",
+                    "key": "7b005f1f-bb40-53bf-9124-3a8bafb42d7b"
+                },
+                {
+                    "label": "رسائل متحركة",
+                    "value": "marquee",
+                    "key": "4299be36-8717-5e4a-87f9-1fcd11caef2e"
+                }
+            ],
+            "value": "ribbon",
+            "selected": [
+                {
+                    "label": "شريط رملي",
+                    "value": "ribbon"
+                }
+            ]
+        },
+        {
+            "id": "dibaj_footer_layout",
+            "key": "ae12a0f3-77cb-5169-8415-46002a7dcf0e",
+            "type": "items",
+            "format": "dropdown-list",
+            "label": "تصميم الفوتر",
+            "options": [
+                {
+                    "label": "أتيليه: أعمدة (افتراضي)",
+                    "value": "atelier",
+                    "key": "95797048-5a4c-53be-8a93-e4b3cf1d57fa"
+                },
+                {
+                    "label": "معرض: الشعار في الوسط ثم الأعمدة",
+                    "value": "gallery",
+                    "key": "fcd4b764-8d08-5513-be30-f737894bfc35"
+                },
+                {
+                    "label": "مختصر",
+                    "value": "compact",
+                    "key": "3df522d9-cfda-534e-942b-0a355ebb45ac"
+                },
+                {
+                    "label": "الفوتر الكلاسيكي",
+                    "value": "classic",
+                    "key": "f393a3e3-2d68-5118-b650-78cddf0be7df"
+                }
+            ],
+            "value": "atelier",
+            "selected": [
+                {
+                    "label": "أتيليه: أعمدة (افتراضي)",
+                    "value": "atelier"
+                }
+            ]
+        },
+        {
+            "id": "dibaj_footer_tone",
+            "key": "ef54cf45-dd98-5c04-9409-8b297afebfbb",
+            "type": "items",
+            "format": "dropdown-list",
+            "label": "طابع الفوتر",
+            "options": [
+                {
+                    "label": "رملي (افتراضي)",
+                    "value": "sand",
+                    "key": "6177668d-d545-592c-9369-c8bc56458f22"
+                },
+                {
+                    "label": "عاجي",
+                    "value": "ivory",
+                    "key": "490ce41c-c84d-580f-958e-da3eedb0f1cf"
+                },
+                {
+                    "label": "بني العباءات الداكن",
+                    "value": "oud",
+                    "key": "f67a6117-aa43-59c7-b5f5-f8435acbf519"
+                }
+            ],
+            "value": "sand",
+            "selected": [
+                {
+                    "label": "رملي (افتراضي)",
+                    "value": "sand"
+                }
+            ]
+        },
+        {
+            "id": "dibaj_footer_promise",
+            "key": "e2d7bb70-a39c-599a-b1db-ad375f6759bb",
+            "type": "boolean",
+            "format": "switch",
+            "label": "شريط وكريب المتجر أعلى الفوتر",
+            "value": true,
+            "selected": true
+        },
+        {
+            "id": "dibaj_footer_about",
+            "key": "01b78e88-f12e-58b3-8656-9ca3baf2c6db",
+            "type": "string",
+            "format": "text",
+            "label": "نبذة المتجر في الفوتر (فارغة = وصف المتجر)",
+            "value": ""
+        },
+        {
+            "id": "dibaj_footer_links_title",
+            "key": "b88cd234-85c0-5490-af0e-5c15f2a0895b",
+            "type": "string",
+            "format": "text",
+            "label": "عنوان عمود الروابط",
+            "value": "روابط مهمة"
+        },
+        {
+            "id": "dibaj_news_tone",
+            "key": "a1b723d1-cb25-5b09-be21-a100855cddeb",
+            "type": "items",
+            "format": "dropdown-list",
+            "label": "طابع بطاقة النشرة",
+            "options": [
+                {
+                    "label": "فاتح (افتراضي)",
+                    "value": "light",
+                    "key": "d94edcce-f7d7-51b4-9562-2b283d7a49ad"
+                },
+                {
+                    "label": "بني العباءات",
+                    "value": "oud",
+                    "key": "b8ef2c83-8eb6-5efc-9b3b-f5229f278422"
+                }
+            ],
+            "value": "light",
+            "selected": [
+                {
+                    "label": "فاتح (افتراضي)",
+                    "value": "light"
+                }
+            ]
+        },
+        {
+            "id": "dibaj_tone",
+            "key": "b18eb695-b53e-58fb-a986-a4c8d6da95db",
+            "type": "items",
+            "format": "dropdown-list",
+            "label": "طابع الصفحات",
+            "options": [
+                {
+                    "label": "عاجي فاتح (افتراضي)",
+                    "value": "ivory",
+                    "key": "6b404b5b-d5d8-5dfe-b7c7-ac83b77252db"
+                },
+                {
+                    "label": "ليلي داكن",
+                    "value": "night",
+                    "key": "62b6c923-e4f3-5564-b7f8-f84faf3b2650"
+                }
+            ],
+            "value": "ivory",
+            "selected": [
+                {
+                    "label": "عاجي فاتح (افتراضي)",
+                    "value": "ivory"
+                }
+            ]
+        },
+        {
+            "id": "dibaj_trust_strip",
+            "key": "f88f9021-9f31-577c-89e8-1b75284b5def",
+            "type": "boolean",
+            "format": "switch",
+            "label": "شريط الثقة أعلى صفحة المنتج",
+            "value": true,
+            "selected": true
+        },
+        {
+            "id": "dibaj_pp_details",
+            "key": "3cf32e00-222f-524e-b4e2-b2c3d6138446",
+            "type": "boolean",
+            "format": "switch",
+            "label": "صفحة المنتج: تفاصيل القماش والتصميم والثبات والفوحان",
+            "value": true,
+            "selected": true
+        },
+        {
+            "id": "dibaj_pp_facts",
+            "key": "edd7033c-49aa-5fa6-84fe-77c27d263394",
+            "type": "boolean",
+            "format": "switch",
+            "label": "صفحة المنتج: التركيز والحجم وسعر المل",
+            "value": true,
+            "selected": true
+        },
+        {
+            "id": "dibaj_pp_gift",
+            "key": "39c1308d-976f-56ac-88f4-c0480d563ccc",
+            "type": "boolean",
+            "format": "switch",
+            "label": "صفحة المنتج: تغليف هدية مع رسالة",
+            "value": true,
+            "selected": true
+        },
+        {
+            "id": "dibaj_pp_pairs",
+            "key": "c798b20f-d685-58d2-8fde-a4fd3cf82dfe",
+            "type": "boolean",
+            "format": "switch",
+            "label": "صفحة المنتج: «يُهدى معه»",
+            "value": true,
+            "selected": true
+        },
+        {
+            "id": "dibaj_motion",
+            "key": "43aa6428-6a73-5c1f-85d4-a0602cd114c3",
+            "label": "تفعيل الحركة (ظهور هادئ، ميلان خفيف بلمعة ذهبية، دخان الجلابيات)",
+            "type": "boolean",
+            "format": "switch",
+            "value": true,
+            "selected": true
+        },
+        {
+            "id": "dibaj_motion_intensity",
+            "key": "88294269-d16f-5b3b-afad-9f234a823d13",
+            "label": "قوة الحركة",
+            "type": "items",
+            "format": "dropdown-list",
+            "options": [
+                {
+                    "label": "هادئة",
+                    "value": "low",
+                    "key": "dcdfd787-c3a4-53d6-a92a-f2f52cd80346"
+                },
+                {
+                    "label": "متوسطة",
+                    "value": "medium",
+                    "key": "28300b8e-ca44-50ce-9155-497e3b757922"
+                },
+                {
+                    "label": "قوية",
+                    "value": "high",
+                    "key": "eb119e74-deaa-5f33-8d62-e26781a286b9"
+                }
+            ],
+            "value": "medium",
+            "selected": [
+                {
+                    "label": "متوسطة",
+                    "value": "medium"
+                }
+            ]
+        },
+        {
+            "id": "product_card_img_ratio",
+            "key": "6ecd9093-d0bf-5655-8951-849bf530b925",
+            "label": "شكل صورة بطاقة المنتج",
+            "required": false,
+            "type": "items",
+            "format": "dropdown-list",
+            "options": [
+                {
+                    "label": "تلقائي",
+                    "value": "auto",
+                    "key": "da791663-1268-5013-a4c4-c698fe0797ed"
+                },
+                {
+                    "label": "مربعة",
+                    "value": "square",
+                    "key": "0dba3c5b-abc0-5135-9873-c4e51487fbca"
+                },
+                {
+                    "label": "أفقية",
+                    "value": "landscape",
+                    "key": "e3095f02-3499-5886-b0c0-6a87312db105"
+                },
+                {
+                    "label": "طولية",
+                    "value": "portrait",
+                    "key": "87edc28d-0b1d-5ea3-b5e3-1d58e214e831"
+                }
+            ],
+            "value": "auto",
+            "selected": [
+                {
+                    "label": "تلقائي",
+                    "value": "auto"
+                }
+            ]
+        },
+        {
+            "id": "squar_photo_bg_image_size",
+            "type": "items",
+            "format": "dropdown-list",
+            "label": "طريقة عرض الصور في قسم قائمة عناصر ",
+            "description": null,
+            "labelHTML": null,
+            "icon": "sicon-list",
+            "selected": [
+                {
+                    "label": "اظهار الصورة كاملةً في المنتصف (Contain)",
+                    "value": "contain",
+                    "key": "f4adec13-6e4c-654b-b978-b2807935ced9"
+                }
+            ],
+            "options": [
+                {
+                    "label": "تغطية الصورة كامل المساحة مع المحافظة على أبعاد الصورة (Cover)",
+                    "value": "cover",
+                    "key": "e9c8ea8f-c5c6-234e-935-3bce269afde4"
+                },
+                {
+                    "label": "اظهار الصورة كاملةً في المنتصف (Contain)",
+                    "value": "contain",
+                    "key": "f4adec13-6e4c-654b-b978-b2807935ced9"
+                }
+            ],
+            "source": "Manual",
+            "required": true
+        },
+        {
+            "type": "boolean",
+            "icon": "sicon-toggle-off",
+            "label": "عرض جميع الصور بنفس الحجم في قسم قائمة عناصر",
+            "description": "يؤثر على العدد الفردي فقط (٣ و٥). العدد الزوجي متساوٍ دائماً. عند التفعيل تُرص الصور في صفوف بحد أقصى ثلاث في السطر",
+            "id": "square_photos_equal_size",
+            "format": "switch",
+            "required": false,
+            "value": false,
+            "selected": false
+        },
+        {
+            "type": "boolean",
+            "icon": "sicon-toggle-off",
+            "label": "وضع عمودي للمنتجات في مربع المنتجات الثابتة في الصفحة الرئيسية",
+            "description": null,
+            "id": "vertical_fixed_products",
+            "format": "switch",
+            "required": false,
+            "value": false,
+            "selected": false
+        },
+        {
+            "type": "boolean",
+            "id": "is_more_button_enabled",
+            "label": "عرض (زر الكل) في الصفحة الرئيسية",
+            "format": "switch"
+        },
+        {
+            "type": "static",
+            "id": "static-line1",
+            "format": "line"
+        },
+        {
+            "type": "static",
+            "format": "title",
+            "id": "static-label2",
+            "value": "<div class='rounded-lg' style='background-color: #21636d; display: flex; justify-content: center; align-items: center;padding: 15px;margin-bottom: 20px !important; flex-direction: column;gap: 15px;'><h6 style='color: #ffffff;font-size: 15px; font-weight: bold;'> خيارات أعلى الصفحة</h6></div>",
+            "variant": "h6"
+        },
+        {
+            "id": "header_is_sticky",
+            "label": "تثبت القائمة الرئيسية أعلى الصفحة عند التمرير لأسفل",
+            "description": "يُنصح بالغاء تفعيلها في حالة وجود عناصر كثيرة في القائمة المنسدلة",
+            "type": "boolean",
+            "icon": "sicon-toggle-off",
+            "format": "switch",
+            "required": false,
+            "value": true,
+            "selected": true
+        },
+        {
+            "id": "header_announcement",
+            "key": "8a867574-8b65-56a0-81f1-a0b3b7575fb0",
+            "label": "شريط إعلان أعلى الهيدر",
+            "required": false,
+            "type": "boolean",
+            "format": "switch",
+            "value": true,
+            "selected": true
+        },
+        {
+            "id": "header_announcement_text",
+            "key": "d6e19eac-a405-5e77-accf-dc87bd7eb380",
+            "label": "نص شريط الإعلان (فارغ = نص الثيم الافتراضي)",
+            "required": false,
+            "type": "string",
+            "format": "text",
+            "value": "",
+            "multilanguage": false
+        },
+        {
+            "id": "header_announcement_link",
+            "key": "3093b391-570d-5413-996d-ac1483bd18f0",
+            "label": "رابط شريط الإعلان",
+            "required": false,
+            "type": "string",
+            "format": "text",
+            "value": "",
+            "multilanguage": false
+        },
+        {
+            "id": "header_announcement_bg",
+            "key": "eb430917-a7fd-5cd4-a3b1-36c9615fc84b",
+            "label": "خلفية شريط الإعلان",
+            "required": false,
+            "type": "string",
+            "format": "color",
+            "value": ""
+        },
+        {
+            "id": "header_announcement_color",
+            "key": "a2f57192-f110-5373-a3e3-8df6f6ebc031",
+            "label": "لون نص شريط الإعلان",
+            "required": false,
+            "type": "string",
+            "format": "color",
+            "value": ""
+        },
+        {
+            "id": "header_style",
+            "key": "d9f64e3a-2e3a-5b01-b14e-345ec0fa8712",
+            "label": "نمط الهيدر",
+            "required": false,
+            "type": "items",
+            "format": "dropdown-list",
+            "options": [
+                {
+                    "label": "ثابت بلون الثيم",
+                    "value": "solid",
+                    "key": "83ab73cc-107b-5d9a-8464-29b73f3534d1"
+                },
+                {
+                    "label": "شفاف ضبابي",
+                    "value": "transparent",
+                    "key": "d52942c7-de77-5a20-9884-6c9e88a9d7c7"
+                },
+                {
+                    "label": "مختصر بدون شريط تعريفي",
+                    "value": "compact",
+                    "key": "88d4cfd7-0f45-5ec7-b587-12cae0bf54de"
+                }
+            ],
+            "value": "solid",
+            "selected": [
+                {
+                    "label": "ثابت بلون الثيم",
+                    "value": "solid"
+                }
+            ]
+        },
+        {
+            "id": "header_search_mode",
+            "key": "053532d1-34a8-598b-8073-f782e80bca4c",
+            "label": "شكل البحث في الهيدر",
+            "required": false,
+            "type": "items",
+            "format": "dropdown-list",
+            "options": [
+                {
+                    "label": "أيقونة فقط",
+                    "value": "icon",
+                    "key": "e3e4a04f-9d4c-5474-8f7b-2a34da5be166"
+                },
+                {
+                    "label": "شريط بحث ظاهر",
+                    "value": "bar",
+                    "key": "75a925b0-65a5-5240-85df-6eec5d1d53aa"
+                }
+            ],
+            "value": "icon",
+            "selected": [
+                {
+                    "label": "أيقونة فقط",
+                    "value": "icon"
+                }
+            ]
+        },
+        {
+            "id": "footer_newsletter",
+            "key": "42c5f6a7-3ac4-5c64-93bb-0e0d6350d99c",
+            "label": "نموذج الاشتراك في النشرة أعلى الفوتر",
+            "required": false,
+            "type": "boolean",
+            "format": "switch",
+            "value": true,
+            "selected": true
+        },
+        {
+            "id": "footer_newsletter_title",
+            "key": "60832e2e-cb05-55a0-9ba0-5b010dab5a47",
+            "label": "عنوان النشرة",
+            "required": false,
+            "type": "string",
+            "format": "text",
+            "value": "كن أول من يشمّ الجديد",
+            "multilanguage": false
+        },
+        {
+            "id": "footer_newsletter_text",
+            "key": "b25447d5-fecf-5376-818d-249677c7ffd7",
+            "label": "وصف النشرة",
+            "required": false,
+            "type": "string",
+            "format": "text",
+            "value": "إصدارات العباءات والأزياء الجديدة وعروض المناسبات تصلك قبل الجميع.",
+            "multilanguage": false
+        },
+        {
+            "id": "catalog_show_banner",
+            "key": "eafe3340-c23c-53e3-a217-038944e5296d",
+            "label": "بنر صورة التصنيف في صفحة التصنيف",
+            "required": false,
+            "type": "boolean",
+            "format": "switch",
+            "value": true,
+            "selected": true
+        },
+        {
+            "id": "catalog_show_subcats",
+            "key": "ee45c032-c6d0-5706-8f9c-79b6305e64c2",
+            "label": "عرض التصنيفات الفرعية كاختصارات",
+            "required": false,
+            "type": "boolean",
+            "format": "switch",
+            "value": true,
+            "selected": true
+        },
+        {
+            "id": "catalog_columns",
+            "key": "6cecaeff-bb7d-5d07-96ff-e218532fc087",
+            "label": "عدد أعمدة المنتجات في صفحات التصنيف",
+            "required": false,
+            "type": "items",
+            "format": "dropdown-list",
+            "options": [
+                {
+                    "label": "عمودان",
+                    "value": "2",
+                    "key": "2eef79e0-b4c8-5276-bea0-efd2098734d5"
+                },
+                {
+                    "label": "3 أعمدة",
+                    "value": "3",
+                    "key": "4116efe1-d5d3-57a2-b6e4-4cebc26a02ec"
+                },
+                {
+                    "label": "4 أعمدة",
+                    "value": "4",
+                    "key": "818f877a-3808-5842-9711-f1aeac66bd0a"
+                }
+            ],
+            "value": "3",
+            "selected": [
+                {
+                    "label": "3 أعمدة",
+                    "value": "3"
+                }
+            ]
+        },
+        {
+            "type": "boolean",
+            "icon": "sicon-toggle-off",
+            "label": "شريط علوي داكن",
+            "description": null,
+            "id": "topnav_is_dark",
+            "format": "switch",
+            "required": false,
+            "value": false,
+            "selected": false
+        },
+        {
+            "type": "boolean",
+            "icon": "sicon-toggle-off",
+            "label": "عرض روابط الصفحات الهامة في الشريط العلوي",
+            "description": "مثل صفحة الهبوط ، المدونة ،الصفحات التعريفية",
+            "id": "important_links",
+            "format": "switch",
+            "required": false,
+            "value": true,
+            "selected": true
+        },
+        {
+            "type": "boolean",
+            "icon": "sicon-toggle-off",
+            "label": "تفعيل قائمة المزيد في القائمة الرئيسية",
+            "description": "عند تفعيلها، ستظهر الروابط الإضافية في قائمة منسدلة تسمى 'المزيد' عند عدم وجود مساحة كافية",
+            "id": "enable_more_menu",
+            "format": "switch",
+            "required": false,
+            "value": true,
+            "selected": true
+        },
+        {
+            "type": "static",
+            "id": "static-line3",
+            "format": "line"
+        },
+        {
+            "type": "static",
+            "format": "title",
+            "id": "static-label4",
+            "value": "<div class='rounded-lg' style='background-color: #21636d; display: flex; justify-content: center; align-items: center;padding: 15px;margin-bottom: 20px !important; flex-direction: column;gap: 15px;'><h6 style='color: #ffffff;font-size: 15px; font-weight: bold;'> خيارات أسفل الصفحة</h6></div>",
+            "variant": "h6"
+        },
+        {
+            "type": "boolean",
+            "icon": "sicon-toggle-off",
+            "label": "الوضع الداكن",
+            "description": null,
+            "id": "footer_is_dark",
+            "format": "switch",
+            "required": false,
+            "value": false,
+            "selected": false
+        },
+        {
+            "type": "static",
+            "id": "static-line5",
+            "format": "line"
+        },
+        {
+            "type": "static",
+            "format": "title",
+            "id": "static-label6",
+            "value": "<div class='rounded-lg' style='background-color: #21636d; display: flex; justify-content: center; align-items: center;padding: 15px;margin-bottom: 20px !important; flex-direction: column;gap: 15px;'><h6 style='color: #ffffff;font-size: 15px; font-weight: bold;'> خيارات صفحة المنتج</h6></div>",
+            "variant": "h6"
+        },
+        {
+            "type": "boolean",
+            "icon": "sicon-toggle-off",
+            "label": "إظهار مسار التنقل في صفحة المنتج",
+            "description": null,
+            "id": "product_show_breadcrumbs",
+            "format": "switch",
+            "required": false,
+            "value": true,
+            "selected": true
+        },
+        {
+            "type": "boolean",
+            "icon": "sicon-toggle-off",
+            "label": "إظهار مسار التنقل في صفحة قائمة المنتجات",
+            "description": null,
+            "id": "product_index_show_breadcrumbs",
+            "format": "switch",
+            "required": false,
+            "value": true,
+            "selected": true
+        },
+        {
+            "type": "boolean",
+            "icon": "sicon-toggle-off",
+            "label": "تفعيل إشعار الإضافة للسلة المحسن",
+            "description": null,
+            "id": "enable_add_product_toast",
+            "format": "switch",
+            "required": false,
+            "value": true,
+            "selected": true
+        },
+        {
+            "type": "boolean",
+            "icon": "sicon-toggle-off",
+            "label": "إظهار زر \"أعلمني عند التوفر\" في بطاقة المنتج",
+            "description": "يظهر زر إشعار التوفر في بطاقات المنتجات التي نفذت كميتها",
+            "id": "notify_when_available_in_card",
+            "format": "switch",
+            "required": false,
+            "value": true,
+            "selected": true
+        },
+        {
+            "type": "boolean",
+            "icon": "sicon-toggle-off",
+            "label": "تثبيت زر الإضافة والكمية أسفل شاشة الجوال",
+            "description": null,
+            "id": "sticky_add_to_cart",
+            "format": "switch",
+            "required": false,
+            "value": true,
+            "selected": true
+        },
+        {
+            "type": "boolean",
+            "icon": "sicon-toggle-off",
+            "label": "اظهار الوسوم",
+            "description": null,
+            "id": "show_tags",
+            "format": "switch",
+            "required": false,
+            "value": true,
+            "selected": true
+        },
+        {
+            "id": "slider_background_size",
+            "type": "items",
+            "format": "dropdown-list",
+            "label": "طريقة عرض الصور في سليدر صور المنتج",
+            "description": null,
+            "labelHTML": null,
+            "icon": "sicon-list",
+            "selected": [
+                {
+                    "label": "اظهار الصورة كاملةً في المنتصف (Contain)",
+                    "value": "contain",
+                    "key": "f4adec13-6e4c-433b-b141-b2807935ced9"
+                }
+            ],
+            "options": [
+                {
+                    "label": "تغطية الصورة كامل المساحة مع المحافظة على أبعاد الصورة (Cover)",
+                    "value": "cover",
+                    "key": "e9c8ea8f-c5c6-438e-9d45-3bce269afde4"
+                },
+                {
+                    "label": "اظهار الصورة كاملةً في المنتصف (Contain)",
+                    "value": "contain",
+                    "key": "f4adec13-6e4c-433b-b141-b2807935ced9"
+                }
+            ],
+            "source": "Manual",
+            "required": true
+        },
+        {
+            "type": "boolean",
+            "icon": "sicon-toggle-off",
+            "label": "تكبير الصور في سليدر صور المنتج",
+            "description": "هذه الخاصية تمكنك من تكبير الصورة لتسهل رؤية المزيد من التفاصيل بها",
+            "id": "imageZoom",
+            "format": "switch",
+            "required": false,
+            "value": false,
+            "selected": false
+        }
+    ],
+    "components": [
+        {
+            "key": "25f6cf26-a53f-4954-9b32-739b311b32c7",
+            "title": {
+                "en": "Brands",
+                "ar": "الماركات التجارية"
+            },
+            "icon": "sicon-award-ribbon",
+            "path": "home.brands",
+            "image": "https://cdn.salla.network/images/themes/raed/preview-images/brands.png?v=1.1",
+            "fields": [
+                {
+                    "type": "static",
+                    "format": "description",
+                    "id": "with-bg",
+                    "value": "<div ><img class='w-full' src='https://cdn.salla.network/images/themes/raed/preview-images/brands.png?v=1.1'></div>"
+                },
+                {
+                    "type": "string",
+                    "icon": "sicon-format-text-alt",
+                    "label": "العنوان",
+                    "multilanguage": true,
+                    "id": "title",
+                    "required": false,
+                    "format": "text",
+                    "description": null,
+                    "placeholder": "أدخل العنوان هنا...",
+                    "minLength": 0,
+                    "maxLength": 200,
+                    "value": "تصفح من خلال العلامات التجارية"
+                },
+                {
+                    "type": "items",
+                    "icon": "sicon-keyboard_arrow_down",
+                    "label": "الماركات التجارية",
+                    "id": "brands",
+                    "format": "dropdown-list",
+                    "description": null,
+                    "selected": [],
+                    "options": [],
+                    "required": true,
+                    "multichoice": true,
+                    "searchable": true,
+                    "source": "brands"
+                }
+            ]
+        },
+        {
+            "key": "541cc423-90c7-4230-8a33-a0342cfde4ad",
+            "title": {
+                "en": "Custom testimonials",
+                "ar": "آراء عملاء مخصصة"
+            },
+            "icon": "sicon-chat-bubbles",
+            "path": "home.custom-testimonials",
+            "image": "https://cdn.salla.network/images/themes/raed/preview-images/custom-testimonials.png?v=1.1",
+            "is_default": true,
+            "fields": [
+                {
+                    "type": "static",
+                    "format": "description",
+                    "id": "static-desc",
+                    "value": "<div ><img class='w-full' src='https://cdn.salla.network/images/themes/raed/preview-images/custom-testimonials.png?v=1.1'></div>"
+                },
+                {
+                    "id": "items",
+                    "key": "0473eb46-c7f5-44c5-bd6f-b1fe716a5e64",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "التقييمات",
+                    "description": null,
+                    "labelHTML": null,
+                    "item_label": "التقييم",
+                    "icon": "sicon-list-add",
+                    "value": [
+                        {
+                            "items.name": "ندى الحسيني",
+                            "items.avatar": "https://cdn.assets.salla.network/prod/stores/themes/default/assets/images/avatar_female.png",
+                            "items.stars": 5,
+                            "items.text": "وصلتني اليوم  وطلعت جميلة متحمسة أجربها ❤️"
+                        },
+                        {
+                            "items.name": "خالد الأحمد",
+                            "items.avatar": "https://cdn.assets.salla.network/prod/stores/themes/default/assets/images/avatar_male.png",
+                            "items.stars": 5,
+                            "items.text": "اشتريت من هنا لعيالي وصراحة شئ لا يعلى عليه 👏"
+                        },
+                        {
+                            "items.name": "خالد المسكريبي",
+                            "items.avatar": "https://cdn.assets.salla.network/prod/stores/themes/default/assets/images/avatar_male.png",
+                            "items.stars": 5,
+                            "items.text": "رهيبين يفكون أزمة. 👌"
+                        },
+                        {
+                            "items.name": "عبدالعزيز اليامي",
+                            "items.avatar": "https://cdn.assets.salla.network/prod/stores/themes/default/assets/images/avatar_male.png",
+                            "items.stars": 5,
+                            "items.text": "أحب هذا المتجر وتعاملهم الراقي مع العملاء ❤️"
+                        }
+                    ],
+                    "fields": [
+                        {
+                            "id": "items.name",
+                            "key": "04e34d04-d1c3-4b75-b1d6-4e5b4ed22623",
+                            "type": "string",
+                            "format": "text",
+                            "label": "اسم العميل",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "اسم العميل",
+                            "icon": "sicon-format-text-alt",
+                            "value": null,
+                            "multilanguage": false,
+                            "required": false
+                        },
+                        {
+                            "id": "items.avatar",
+                            "key": "9ae4a6cc-7d20-4ae9-8bc0-33b2452502ca",
+                            "type": "string",
+                            "format": "image",
+                            "label": "صورة العميل",
+                            "description": "المقاس المناسب للصورة هو 68*68 بكسل",
+                            "labelHTML": null,
+                            "placeholder": "e.g. https://hostname.com/image.png",
+                            "icon": "sicon-image",
+                            "value": null,
+                            "required": true
+                        },
+                        {
+                            "id": "items.stars",
+                            "type": "number",
+                            "format": "integer",
+                            "label": "عدد النجوم",
+                            "description": null,
+                            "key": "f0caf793-88f8-4178-b1cc-a7ace5c09ff6",
+                            "labelHTML": "من 1 إلى 5",
+                            "placeholder": "القيمة",
+                            "icon": "sicon-pencil-ruler",
+                            "value": 5,
+                            "required": false,
+                            "minimum": 1,
+                            "maximum": 5
+                        },
+                        {
+                            "id": "items.text",
+                            "key": "0d474cc4-39f6-4495-8e24-a8eb10d4bbab",
+                            "type": "string",
+                            "format": "textarea",
+                            "label": "نص التقييم",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "نص التقييم",
+                            "icon": "sicon-format-text-alt",
+                            "value": null,
+                            "multilanguage": true,
+                            "required": false
+                        }
+                    ],
+                    "required": false,
+                    "minLength": 1,
+                    "maxLength": 30
+                }
+            ]
+        },
+        {
+            "key": "e8852282-5b8e-59a7-a433-9619fd9d6da6",
+            "title": {
+                "ar": "واجهة الأزياء الرئيسية - ديباج",
+                "en": "Perfume hero - Waqar"
+            },
+            "icon": "sicon-image",
+            "path": "home.dibaj-hero",
+            "fields": [
+                {
+                    "id": "eyebrow",
+                    "key": "dfcad675-f970-592e-a2c2-262eee845891",
+                    "type": "string",
+                    "format": "text",
+                    "label": "عنوان صغير أعلى العنوان",
+                    "value": "مجموعة الشتاء ١٤٤٨"
+                },
+                {
+                    "id": "title",
+                    "key": "6372d0f8-861d-5f03-a826-62c6386cc9ce",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان الرئيسي",
+                    "value": "ديباج.. فخامة النسيج وأناقة الحضور"
+                },
+                {
+                    "id": "subtitle",
+                    "key": "2b589c6d-95aa-5ad9-bfac-e38fb864d3fc",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "الوصف",
+                    "value": "عباءات وأزياء مصممة بعناية من أجود خامات الكريب الملكي والحرير الطبيعي بقصّات تمنحكِ انسيابية وثقة في كل مناسبة."
+                },
+                {
+                    "id": "image",
+                    "key": "fcb531e3-9bb6-507c-b968-9030d19cde4c",
+                    "type": "string",
+                    "format": "image",
+                    "label": "صورة الخلفية للكمبيوتر (1600×900)",
+                    "value": ""
+                },
+                {
+                    "id": "image_mobile",
+                    "key": "5bd0f57f-2f9f-5396-8d26-68004f998676",
+                    "type": "string",
+                    "format": "image",
+                    "label": "صورة الخلفية للجوال (اختياري، طولية)",
+                    "value": ""
+                },
+                {
+                    "id": "cta",
+                    "key": "8cef5cd1-a52b-5eb8-ab5e-ac2cc538da1e",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص الزر الأول",
+                    "value": "تسوّق الأزياء"
+                },
+                {
+                    "id": "cta_url",
+                    "key": "d8902e75-2614-53df-869d-3bba7780afd5",
+                    "type": "string",
+                    "format": "text",
+                    "label": "رابط الزر الأول",
+                    "value": "/search?q=قطعة"
+                },
+                {
+                    "id": "cta2",
+                    "key": "e4c8a519-3b00-52a4-9b46-cdcb88804030",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص الزر الثاني",
+                    "value": "اكتشفي التشكيلة"
+                },
+                {
+                    "id": "cta2_url",
+                    "key": "726d9eec-0798-557f-bbf1-12ed6b9d2d96",
+                    "type": "string",
+                    "format": "text",
+                    "label": "رابط الزر الثاني",
+                    "value": "#dibaj-categories"
+                },
+                {
+                    "id": "show_notes",
+                    "key": "f1afdf90-f8df-51f1-841f-54f271a4e692",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار شريط النفحات",
+                    "value": true,
+                    "selected": true
+                },
+                {
+                    "id": "notes",
+                    "key": "df18c2c7-2555-57a6-a66f-24a1ccd63e27",
+                    "type": "string",
+                    "format": "text",
+                    "label": "النفحات (مفصولة بفواصل)",
+                    "value": "كريب ملكي، حرير طبيعي، لينن صيفي، تطريز يدوي"
+                },
+                {
+                    "id": "smoke",
+                    "key": "c51dae51-112b-5fce-9baf-bffa27389ffc",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "تأثير دخان الجلابيات المتصاعد",
+                    "value": true,
+                    "selected": true
+                },
+                {
+                    "id": "layout",
+                    "key": "4e05b020-e6e4-5c65-93d8-f2cc62b984b8",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "التخطيط",
+                    "options": [
+                        {
+                            "label": "نهاري فاتح (افتراضي)",
+                            "value": "daylight",
+                            "key": "0134aa65-4843-59d8-8a1f-f847db003ab7"
+                        },
+                        {
+                            "label": "ليلي: نص على جانب والصورة ظاهرة",
+                            "value": "split",
+                            "key": "f3e16795-923b-50d6-bd6f-9ebdeee8dd55"
+                        },
+                        {
+                            "label": "ليلي: تعتيم كامل للصورة",
+                            "value": "overlay",
+                            "key": "8d81036b-6074-5f12-a64e-fa3526bb9cb9"
+                        },
+                        {
+                            "label": "ليلي: نص في المنتصف",
+                            "value": "centered",
+                            "key": "714eeafd-212d-5ee3-bfe0-e0af79bb3ca3"
+                        }
+                    ],
+                    "value": "cinema",
+                    "selected": [
+                        {
+                            "label": "نهاري فاتح (افتراضي)",
+                            "value": "daylight"
+                        }
+                    ]
+                },
+                {
+                    "id": "align",
+                    "key": "60160d62-374b-5fea-b1f0-a965c5f2ef96",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "محاذاة النص",
+                    "options": [
+                        {
+                            "label": "بداية السطر",
+                            "value": "start",
+                            "key": "6526d35b-5035-5962-ae9e-8a09e6ab0c25"
+                        },
+                        {
+                            "label": "المنتصف",
+                            "value": "center",
+                            "key": "317b4325-ab38-5475-bd43-7279359083e5"
+                        }
+                    ],
+                    "value": "start",
+                    "selected": [
+                        {
+                            "label": "بداية السطر",
+                            "value": "start"
+                        }
+                    ]
+                },
+                {
+                    "id": "height",
+                    "key": "5c68eeb3-b331-522e-a18b-804973523f6c",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "ارتفاع الواجهة",
+                    "options": [
+                        {
+                            "label": "متوسط",
+                            "value": "medium",
+                            "key": "d1a7079d-9e68-5c74-a629-5875c22b47f4"
+                        },
+                        {
+                            "label": "طويل",
+                            "value": "tall",
+                            "key": "bc900efc-5227-5485-bbff-6d2dd7e16ccd"
+                        },
+                        {
+                            "label": "ملء الشاشة",
+                            "value": "full",
+                            "key": "84ad8d85-52fd-517a-9faf-8a9e3b9ed260"
+                        }
+                    ],
+                    "value": "tall",
+                    "selected": [
+                        {
+                            "label": "طويل",
+                            "value": "tall"
+                        }
+                    ]
+                },
+                {
+                    "id": "overlay",
+                    "key": "2df8adca-f14c-5695-82a2-9eea8b776deb",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "قوة التعتيم",
+                    "options": [
+                        {
+                            "label": "خفيف",
+                            "value": "light",
+                            "key": "3f9bb4b9-c127-5e91-aaf5-192f06a5f8ff"
+                        },
+                        {
+                            "label": "متوسط",
+                            "value": "medium",
+                            "key": "09a444d0-22ee-5df7-85ea-206733780b9d"
+                        },
+                        {
+                            "label": "قوي",
+                            "value": "strong",
+                            "key": "7331cc36-d401-50d1-9373-978db28ff4d1"
+                        }
+                    ],
+                    "value": "medium",
+                    "selected": [
+                        {
+                            "label": "متوسط",
+                            "value": "medium"
+                        }
+                    ]
+                },
+                {
+                    "id": "text_color",
+                    "key": "6cf56998-0e1b-57a1-9a92-b4cdb2d19607",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون النص (اختياري، فارغ = تلقائي)",
+                    "value": ""
+                }
+            ],
+            "is_default": true
+        },
+        {
+            "key": "554a4e8f-80e3-56d9-a140-2cd2df439430",
+            "title": {
+                "ar": "العائلات القطعةية - ديباج",
+                "en": "Fragrance families - Waqar"
+            },
+            "icon": "sicon-layers",
+            "path": "home.dibaj-categories",
+            "fields": [
+                {
+                    "id": "eyebrow",
+                    "key": "ca58b431-b103-5ee6-be62-8509e37eff67",
+                    "type": "string",
+                    "format": "text",
+                    "label": "عنوان صغير",
+                    "value": "العائلات القطعةية"
+                },
+                {
+                    "id": "title",
+                    "key": "d5b86415-25e6-5f0c-a5c3-b4a9efb76b6b",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان",
+                    "value": "تسوّق حسب الرائحة التي تحبها"
+                },
+                {
+                    "id": "subtitle",
+                    "key": "1e662ff9-5c23-5db5-96a7-0a36dbb32781",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "الوصف",
+                    "value": ""
+                },
+                {
+                    "id": "layout",
+                    "key": "b8b95890-a78f-5143-95b0-5f781a056767",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "شكل البطاقات",
+                    "options": [
+                        {
+                            "label": "أقواس (شكل القارورة)",
+                            "value": "arches",
+                            "key": "d29c28c7-657f-5054-9688-0b02322b4f63"
+                        },
+                        {
+                            "label": "دوائر",
+                            "value": "circles",
+                            "key": "2d6bcf12-df75-5e58-9600-31f49ddba009"
+                        },
+                        {
+                            "label": "شريط قابل للسحب",
+                            "value": "strip",
+                            "key": "c4f66d87-7be1-5dde-ab69-b5b399947646"
+                        }
+                    ],
+                    "value": "arches",
+                    "selected": [
+                        {
+                            "label": "أقواس (شكل القارورة)",
+                            "value": "arches"
+                        }
+                    ]
+                },
+                {
+                    "id": "columns",
+                    "key": "6cf1979c-092e-5bfb-b276-e2915e89b376",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "عدد الأعمدة في الكمبيوتر",
+                    "options": [
+                        {
+                            "label": "3 أعمدة",
+                            "value": "3",
+                            "key": "36b292de-26ee-509a-908a-f4a123fbad1c"
+                        },
+                        {
+                            "label": "4 أعمدة",
+                            "value": "4",
+                            "key": "43da59de-aa89-5639-a9ca-6a29e0c7bc5e"
+                        },
+                        {
+                            "label": "5 أعمدة",
+                            "value": "5",
+                            "key": "0a35ffd5-0590-5fe0-827b-63e3ef7c804e"
+                        },
+                        {
+                            "label": "6 أعمدة",
+                            "value": "6",
+                            "key": "66f8fbf0-395e-5515-9948-624e968dc18b"
+                        }
+                    ],
+                    "value": "6",
+                    "selected": [
+                        {
+                            "label": "6 أعمدة",
+                            "value": "6"
+                        }
+                    ]
+                },
+                {
+                    "id": "categories",
+                    "key": "ae46d412-fe00-5b6e-b5eb-404f547855f0",
+                    "label": "تصنيفات المتجر (فارغة = العائلات أدناه)",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "selected": [],
+                    "options": [],
+                    "source": "categories",
+                    "value": [],
+                    "multichoice": true,
+                    "searchable": true
+                },
+                {
+                    "id": "items",
+                    "key": "5a2f2595-f1ac-531f-b65d-96c86af20375",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "العائلات",
+                    "item_label": "عائلة",
+                    "minLength": 2,
+                    "maxLength": 12,
+                    "value": [
+                        {
+                            "items.title": "العباءات",
+                            "items.caption": "دافئ وعميق",
+                            "items.image": "",
+                            "items.color": "#5b3a24",
+                            "items.url": "/search?q=كريب"
+                        },
+                        {
+                            "items.title": "الورد",
+                            "items.caption": "طائفي وبلغاري",
+                            "items.image": "",
+                            "items.color": "#9e4a5a",
+                            "items.url": "/search?q=ورد"
+                        },
+                        {
+                            "items.title": "المناسبات",
+                            "items.caption": "شرقي فاخر",
+                            "items.image": "",
+                            "items.color": "#a86b2d",
+                            "items.url": "/search?q=مناسبات"
+                        }
+                    ],
+                    "fields": [
+                        {
+                            "id": "items.title",
+                            "key": "609eb074-bc70-590e-add8-986585f89a1c",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الاسم",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.caption",
+                            "key": "e36e48ab-36ba-52cc-8ba5-4072cbc2281d",
+                            "type": "string",
+                            "format": "text",
+                            "label": "وصف قصير",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.image",
+                            "key": "8868e78a-e662-52b1-82cb-ab83db1999a4",
+                            "type": "string",
+                            "format": "image",
+                            "label": "الصورة",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.color",
+                            "key": "bae871b4-2a0c-5aa1-a06a-b8d63d904909",
+                            "type": "string",
+                            "format": "color",
+                            "label": "لون العائلة",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.url",
+                            "key": "b9c2e975-ee0f-577b-b7cb-ecac5a497948",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الرابط",
+                            "value": ""
+                        }
+                    ]
+                }
+            ],
+            "is_default": true
+        },
+        {
+            "key": "d7913ea4-8a54-5b2b-bd33-5e61eec6dc7f",
+            "title": {
+                "ar": "مجموعة أزياء - ديباج",
+                "en": "Perfume collection - Waqar"
+            },
+            "icon": "sicon-store",
+            "path": "home.dibaj-collection",
+            "fields": [
+                {
+                    "id": "eyebrow",
+                    "key": "bc69cd7e-6ded-57dd-a44b-afb6436ea27c",
+                    "type": "string",
+                    "format": "text",
+                    "label": "عنوان صغير",
+                    "value": "مختارات ديباج"
+                },
+                {
+                    "id": "title",
+                    "key": "6e9c06d5-8982-5fa5-b0e7-364f6249fa55",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان",
+                    "value": "الأكثر حضورًا هذا الموسم"
+                },
+                {
+                    "id": "subtitle",
+                    "key": "07bd7f46-daa5-5837-9e52-9a3736486716",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "الوصف",
+                    "value": ""
+                },
+                {
+                    "id": "all_text",
+                    "key": "d395f5d9-3f12-5b88-a2c7-10c89670a56e",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص رابط عرض الكل",
+                    "value": "عرض الكل"
+                },
+                {
+                    "id": "all_url",
+                    "key": "dfdbb4ba-a8eb-5571-81b4-74d7e5ea49a0",
+                    "type": "string",
+                    "format": "text",
+                    "label": "رابط عرض الكل",
+                    "value": "/products"
+                },
+                {
+                    "id": "products",
+                    "key": "a695b31f-a135-5358-8a6c-c4fd23ef0183",
+                    "label": "منتجات المتجر (فارغة = أحدث المنتجات)",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "selected": [],
+                    "options": [],
+                    "source": "products",
+                    "value": [],
+                    "multichoice": true,
+                    "searchable": true
+                },
+                {
+                    "id": "layout",
+                    "key": "cad5f15c-23a0-5408-b093-0b436a1af571",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "طريقة العرض",
+                    "options": [
+                        {
+                            "label": "شبكة",
+                            "value": "grid",
+                            "key": "febdc6a5-89a5-5c2e-8027-cb4967c9e143"
+                        },
+                        {
+                            "label": "شريط قابل للسحب",
+                            "value": "carousel",
+                            "key": "619b34e9-79ec-5136-905d-56b15e22153a"
+                        }
+                    ],
+                    "value": "grid",
+                    "selected": [
+                        {
+                            "label": "شبكة",
+                            "value": "grid"
+                        }
+                    ]
+                },
+                {
+                    "id": "columns",
+                    "key": "d37d4ea9-3851-57c6-9850-51830e6f02ff",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "عدد الأعمدة في الكمبيوتر",
+                    "options": [
+                        {
+                            "label": "عمودان",
+                            "value": "2",
+                            "key": "08b9dfbc-21aa-5393-9d23-2913664f657a"
+                        },
+                        {
+                            "label": "3 أعمدة",
+                            "value": "3",
+                            "key": "5380dad5-121b-5d17-8ace-7fc136a6b09d"
+                        },
+                        {
+                            "label": "4 أعمدة",
+                            "value": "4",
+                            "key": "e0b77d0b-1fc4-58fd-893b-b8a602b8ccea"
+                        },
+                        {
+                            "label": "5 أعمدة",
+                            "value": "5",
+                            "key": "68653db3-66d6-50fd-aa04-def4e253339b"
+                        }
+                    ],
+                    "value": "4",
+                    "selected": [
+                        {
+                            "label": "4 أعمدة",
+                            "value": "4"
+                        }
+                    ]
+                },
+                {
+                    "id": "limit",
+                    "key": "c1e8b84d-3856-577e-a75a-db41edb65a06",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "عدد المنتجات",
+                    "options": [
+                        {
+                            "label": "4 منتجات",
+                            "value": "4",
+                            "key": "cbca1f08-2f7b-5682-b496-0fe4470b90b7"
+                        },
+                        {
+                            "label": "6 منتجات",
+                            "value": "6",
+                            "key": "ab31f26f-c2fa-5ded-8fba-aebda4aaca50"
+                        },
+                        {
+                            "label": "8 منتجات",
+                            "value": "8",
+                            "key": "40c449ab-c10a-5667-948d-0d28ddd26308"
+                        },
+                        {
+                            "label": "12 منتجات",
+                            "value": "12",
+                            "key": "2f439446-57da-55fb-800c-b3e3f961e90d"
+                        }
+                    ],
+                    "value": "4",
+                    "selected": [
+                        {
+                            "label": "4 منتجات",
+                            "value": "4"
+                        }
+                    ]
+                },
+                {
+                    "id": "card_style",
+                    "key": "c4ddf7c9-6df6-5896-9beb-ed92a8a3657f",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "شكل البطاقة",
+                    "options": [
+                        {
+                            "label": "قوس فاخر",
+                            "value": "arch",
+                            "key": "6f9830c6-a23e-5716-9a47-0b069c06f055"
+                        },
+                        {
+                            "label": "حواف ناعمة",
+                            "value": "soft",
+                            "key": "9d0adb5a-e71e-5af3-8697-cb4b60085c35"
+                        },
+                        {
+                            "label": "إطار ذهبي",
+                            "value": "frame",
+                            "key": "3c34cd4b-66de-5645-9539-c5d979816717"
+                        }
+                    ],
+                    "value": "arch",
+                    "selected": [
+                        {
+                            "label": "قوس فاخر",
+                            "value": "arch"
+                        }
+                    ]
+                },
+                {
+                    "id": "head_align",
+                    "key": "9644356c-8ade-555a-8254-cd0529429184",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "محاذاة العنوان",
+                    "options": [
+                        {
+                            "label": "العنوان ورابط عرض الكل في سطر",
+                            "value": "split",
+                            "key": "79f257f6-7a78-5d46-9d26-febe073c1bba"
+                        },
+                        {
+                            "label": "في المنتصف",
+                            "value": "center",
+                            "key": "1ddcd3bd-4729-5161-b2a7-8abf3e5a3ae7"
+                        }
+                    ],
+                    "value": "split",
+                    "selected": [
+                        {
+                            "label": "العنوان ورابط عرض الكل في سطر",
+                            "value": "split"
+                        }
+                    ]
+                },
+                {
+                    "id": "show_concentration",
+                    "key": "6d51b982-f977-5ea3-98d8-7d1f7e808e5f",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار شارة التركيز",
+                    "value": true,
+                    "selected": true
+                },
+                {
+                    "id": "show_size",
+                    "key": "acc9c773-1c80-565c-9f46-26ff8082193a",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار الحجم وسعر المل",
+                    "value": true,
+                    "selected": true
+                },
+                {
+                    "id": "show_notes",
+                    "key": "db4a78fb-0a47-5bf6-a9da-14d6ab857d62",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار النفحات",
+                    "value": true,
+                    "selected": true
+                },
+                {
+                    "id": "items",
+                    "key": "5047dcb4-0545-5432-8b4e-3261218cfcac",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "تخصيص البطاقات (اختياري)",
+                    "item_label": "قطعة",
+                    "minLength": 0,
+                    "maxLength": 16,
+                    "value": [],
+                    "fields": [
+                        {
+                            "id": "items.name",
+                            "key": "2d6c719e-40bf-5c6e-b5a1-e907bee7a5c9",
+                            "type": "string",
+                            "format": "text",
+                            "label": "اسم القطعة",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.image",
+                            "key": "e841bcbc-c9b7-5efd-9bb9-99dad4a77709",
+                            "type": "string",
+                            "format": "image",
+                            "label": "الصورة",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.price",
+                            "key": "abddd05d-f51e-5da3-956f-abbfbe988254",
+                            "type": "string",
+                            "format": "text",
+                            "label": "السعر",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.old",
+                            "key": "42c63189-4a03-51fb-b597-43cedfcf0d86",
+                            "type": "string",
+                            "format": "text",
+                            "label": "السعر قبل الخصم",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.url",
+                            "key": "2ae87de4-0807-57d6-9ec8-b15d61508102",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الرابط",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.concentration",
+                            "key": "cca36cb7-3e49-53ea-b3db-113a7d911510",
+                            "type": "string",
+                            "format": "text",
+                            "label": "التركيز (EDP / EDT / Extrait / Oil)",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.size",
+                            "key": "9df231b3-e5cf-5181-a312-a134f6d3ecda",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الحجم (مثال: 100 مل)",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.notes",
+                            "key": "bb2b0536-1514-522d-bed5-ea51b912e5e9",
+                            "type": "string",
+                            "format": "text",
+                            "label": "النفحات (مفصولة بفواصل)",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.badge",
+                            "key": "ea12f6a8-0dd4-516f-b668-b0d0f58f99ee",
+                            "type": "string",
+                            "format": "text",
+                            "label": "شارة (جديد، الأكثر طلبًا…)",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.family",
+                            "key": "dafb8021-028f-5d3c-a010-7214e44ff52a",
+                            "type": "string",
+                            "format": "text",
+                            "label": "العائلة القطعةية (للمكتشف)",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.occasion",
+                            "key": "79945a25-040d-5920-aa33-2bd2b1348aec",
+                            "type": "string",
+                            "format": "text",
+                            "label": "المناسبة (للمكتشف)",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.intensity",
+                            "key": "0986c287-dc38-51bb-98b1-3a802831c149",
+                            "type": "string",
+                            "format": "text",
+                            "label": "قوة الحضور (للمكتشف)",
+                            "value": ""
+                        }
+                    ]
+                }
+            ],
+            "is_default": true
+        },
+        {
+            "key": "4f4119e1-34d8-5cac-b994-e35dea7f98a0",
+            "title": {
+                "ar": "تفاصيل القماش والتصميم التفاعلي - ديباج",
+                "en": "Scent notes pyramid - Waqar"
+            },
+            "icon": "sicon-layers",
+            "path": "home.dibaj-spotlight",
+            "fields": [
+                {
+                    "id": "eyebrow",
+                    "key": "b7ade6d2-cadb-52ca-966d-ddf4abe60f13",
+                    "type": "string",
+                    "format": "text",
+                    "label": "عنوان صغير",
+                    "value": "تفاصيل القماش والتصميم"
+                },
+                {
+                    "id": "title",
+                    "key": "d300c00c-88cb-5339-a372-a1d5bf1e2451",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان",
+                    "value": "اقرأ القطعة قبل أن تشمّه"
+                },
+                {
+                    "id": "subtitle",
+                    "key": "182ac2c2-5457-5e54-871e-965a69c2ae78",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "الوصف",
+                    "value": "كل قطعة يتكشّف على ثلاث مراحل. مرّر على الطبقات لتعرف ما ستشمّه في أول دقيقة، وبعد ساعة، وفي آخر اليوم."
+                },
+                {
+                    "id": "product",
+                    "key": "4b18bdd5-4ebc-5471-a67e-21571dc0ece4",
+                    "label": "القطعة المعروض (منتج من المتجر)",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "selected": [],
+                    "options": [],
+                    "source": "products",
+                    "value": [],
+                    "multichoice": false,
+                    "searchable": true
+                },
+                {
+                    "id": "name",
+                    "key": "1cff90b2-3e3c-5f9a-bc0f-4bd97a1e95f6",
+                    "type": "string",
+                    "format": "text",
+                    "label": "اسم القطعة (بدون منتج)",
+                    "value": "كريب ملكي — أو دو بارفان 100 مل"
+                },
+                {
+                    "id": "image",
+                    "key": "2de77a56-135a-575e-9ade-086ea4d15201",
+                    "type": "string",
+                    "format": "image",
+                    "label": "صورة القطعة",
+                    "value": ""
+                },
+                {
+                    "id": "price",
+                    "key": "0f039a53-4798-500c-9607-42a76fbd1519",
+                    "type": "string",
+                    "format": "text",
+                    "label": "السعر (بدون منتج)",
+                    "value": "359"
+                },
+                {
+                    "id": "concentration",
+                    "key": "6d99802e-19b3-5002-a4cc-99617e56743c",
+                    "type": "string",
+                    "format": "text",
+                    "label": "التركيز",
+                    "value": "أو دو بارفان"
+                },
+                {
+                    "id": "url",
+                    "key": "7ec64c2a-0bf0-5138-8c9b-8b6f6394a616",
+                    "type": "string",
+                    "format": "text",
+                    "label": "الرابط",
+                    "value": "/search?q=كريب"
+                },
+                {
+                    "id": "top",
+                    "key": "ebfa0111-7cc8-5fd7-bc96-68f2e3905404",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نفحات المقدمة",
+                    "value": "زعفران، هيل، برغموت"
+                },
+                {
+                    "id": "top_text",
+                    "key": "b156007e-e636-55c4-a375-ab9f16649bcd",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "وصف المقدمة",
+                    "value": "افتتاحية مشرقة دافئة: زعفران وهيل يلمعان في أول ربع ساعة."
+                },
+                {
+                    "id": "heart",
+                    "key": "16124ff4-3f85-5f05-8740-c0a16d498480",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نفحات القلب",
+                    "value": "كريب كمبودي، حرير طبيعي"
+                },
+                {
+                    "id": "heart_text",
+                    "key": "2be419b1-ff93-55cb-9013-562ce6b6802e",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "وصف القلب",
+                    "value": "قلب شرقي من العباءات الكمبودي يلتف حوله الورد الطائفي لساعات."
+                },
+                {
+                    "id": "base",
+                    "key": "781c50c6-02df-564f-9c49-f13f1f663bfc",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نفحات القاعدة",
+                    "value": "مناسبات، صندل، لينن صيفي"
+                },
+                {
+                    "id": "base_text",
+                    "key": "bbee6764-b140-5e87-afab-6a1a239849eb",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "وصف القاعدة",
+                    "value": "قاعدة مناسباتية ناعمة بالصندل واللينن صيفي تبقى على الثوب حتى اليوم التالي."
+                },
+                {
+                    "id": "show_meters",
+                    "key": "a0220810-6059-512f-9c7b-f7f2a38229ff",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار مؤشرات الثبات والفوحان",
+                    "value": true,
+                    "selected": true
+                },
+                {
+                    "id": "longevity",
+                    "key": "92b56a6e-dce1-557a-b1a9-647f5455fa1a",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "الثبات (بدون منتج)",
+                    "options": [
+                        {
+                            "label": "1",
+                            "value": "1",
+                            "key": "0849752a-e566-517a-a72a-712a68268709"
+                        },
+                        {
+                            "label": "2",
+                            "value": "2",
+                            "key": "3d5ca54c-02b1-57f5-9f81-40c93b076fc8"
+                        },
+                        {
+                            "label": "3",
+                            "value": "3",
+                            "key": "3edddc3c-cc21-538b-a754-561e6203df6a"
+                        },
+                        {
+                            "label": "4",
+                            "value": "4",
+                            "key": "edacee35-75d9-5afe-8d5c-975e5eb89275"
+                        },
+                        {
+                            "label": "5",
+                            "value": "5",
+                            "key": "60104905-0c69-58cb-a1cc-30dbcea80d81"
+                        }
+                    ],
+                    "value": "5",
+                    "selected": [
+                        {
+                            "label": "5",
+                            "value": "5"
+                        }
+                    ]
+                },
+                {
+                    "id": "sillage",
+                    "key": "2194bd7f-a498-5022-9717-0f4952c15938",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "الفوحان (بدون منتج)",
+                    "options": [
+                        {
+                            "label": "1",
+                            "value": "1",
+                            "key": "8d9e8c31-11b6-5245-90fc-f3b5ab941bd1"
+                        },
+                        {
+                            "label": "2",
+                            "value": "2",
+                            "key": "c31ce874-6dd3-57fe-9628-c509240b9b19"
+                        },
+                        {
+                            "label": "3",
+                            "value": "3",
+                            "key": "c109cade-c532-5bc0-9b12-3530642c836e"
+                        },
+                        {
+                            "label": "4",
+                            "value": "4",
+                            "key": "67c740f3-0547-5fbb-a7b9-6c1fa3c40d82"
+                        },
+                        {
+                            "label": "5",
+                            "value": "5",
+                            "key": "bf659678-d276-5be5-b43e-c59fa82c89b9"
+                        }
+                    ],
+                    "value": "4",
+                    "selected": [
+                        {
+                            "label": "4",
+                            "value": "4"
+                        }
+                    ]
+                },
+                {
+                    "id": "occasions",
+                    "key": "8d92b8d1-435f-5d6c-87f5-8d43cbb8cbbf",
+                    "type": "string",
+                    "format": "text",
+                    "label": "المناسبات",
+                    "value": "مساء، مناسبات، شتاء"
+                },
+                {
+                    "id": "layout",
+                    "key": "34525886-8018-5494-a9e7-193f69397fef",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "موضع الصورة",
+                    "options": [
+                        {
+                            "label": "الصورة في البداية",
+                            "value": "image-start",
+                            "key": "ef3e06fe-23f9-570e-9a91-7e5cbe93e4b9"
+                        },
+                        {
+                            "label": "الصورة في النهاية",
+                            "value": "image-end",
+                            "key": "f843d57d-274c-5e4d-970a-de70955e5218"
+                        }
+                    ],
+                    "value": "image-start",
+                    "selected": [
+                        {
+                            "label": "الصورة في البداية",
+                            "value": "image-start"
+                        }
+                    ]
+                }
+            ],
+            "is_default": true
+        },
+        {
+            "key": "bedbe0f7-04d2-582b-87e7-31a570c82011",
+            "title": {
+                "ar": "حكاية العباءات والأصل - ديباج",
+                "en": "Oud origin story - Waqar"
+            },
+            "icon": "sicon-book-open",
+            "path": "home.dibaj-atelier",
+            "fields": [
+                {
+                    "id": "eyebrow",
+                    "key": "b5a18d46-3c72-5db8-8aec-14276ae9d5ed",
+                    "type": "string",
+                    "format": "text",
+                    "label": "عنوان صغير",
+                    "value": "من الغابة إلى قارورتك"
+                },
+                {
+                    "id": "title",
+                    "key": "8a64a92d-de37-5d2e-89df-2a4098574ca5",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان",
+                    "value": "حكاية العباءات"
+                },
+                {
+                    "id": "text",
+                    "key": "143623e3-2563-595e-9649-799854e1f79c",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "النص",
+                    "value": "نختار خشب العباءات من أشجار معمّرة، ونقطّره ببطء على نار هادئة لأيام، ثم نتركه يتعتّق حتى تنضج رائحته. لكل قطرة أصل نعرفه وقصة نرويها."
+                },
+                {
+                    "id": "image",
+                    "key": "2cfa699c-ba54-5eae-b8f4-6973b2f489f9",
+                    "type": "string",
+                    "format": "image",
+                    "label": "الصورة (4:3)",
+                    "value": ""
+                },
+                {
+                    "id": "origins",
+                    "key": "a5b5f069-8e72-5772-8444-45af78bc43b2",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "مصادر العباءات",
+                    "item_label": "مصدر",
+                    "minLength": 0,
+                    "maxLength": 6,
+                    "value": [
+                        {
+                            "origins.name": "كمبوديا",
+                            "origins.note": "حلو وفاكهي، الأكثر طلبًا"
+                        },
+                        {
+                            "origins.name": "الهند (آسام)",
+                            "origins.note": "حيواني عميق وثابت"
+                        },
+                        {
+                            "origins.name": "ماليزيا",
+                            "origins.note": "خشبي نظيف ومتوازن"
+                        }
+                    ],
+                    "fields": [
+                        {
+                            "id": "origins.name",
+                            "key": "8d16ece0-8854-5edf-873b-e3732f430739",
+                            "type": "string",
+                            "format": "text",
+                            "label": "البلد / المصدر",
+                            "value": ""
+                        },
+                        {
+                            "id": "origins.note",
+                            "key": "637471ab-7734-5fc4-89ba-0ccf3b4d3816",
+                            "type": "string",
+                            "format": "text",
+                            "label": "وصف الرائحة",
+                            "value": ""
+                        }
+                    ]
+                },
+                {
+                    "id": "stats",
+                    "key": "6768d690-80d2-5b88-87cf-58f338d45177",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "أرقام مميزة",
+                    "item_label": "رقم",
+                    "minLength": 0,
+                    "maxLength": 4,
+                    "value": [
+                        {
+                            "stats.value": "+٢٠",
+                            "stats.label": "سنة عمر الشجرة"
+                        },
+                        {
+                            "stats.value": "١٢",
+                            "stats.label": "يومًا من التقطير"
+                        },
+                        {
+                            "stats.value": "١٠٠٪",
+                            "stats.label": "طبيعي وأصلي"
+                        }
+                    ],
+                    "fields": [
+                        {
+                            "id": "stats.value",
+                            "key": "ae806cc6-3dd4-52b0-9834-5bf5df0bdc07",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الرقم",
+                            "value": ""
+                        },
+                        {
+                            "id": "stats.label",
+                            "key": "eead9ad4-c8dc-5a5b-8bc7-afa45c5e62cc",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الوصف",
+                            "value": ""
+                        }
+                    ]
+                },
+                {
+                    "id": "cta",
+                    "key": "3a6a133e-4f0d-5d76-99f0-ab894176a724",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص الزر",
+                    "value": "تسوّق دهن العباءات"
+                },
+                {
+                    "id": "cta_url",
+                    "key": "3c0e9262-7d88-5809-ae77-2a912e719b9c",
+                    "type": "string",
+                    "format": "text",
+                    "label": "رابط الزر",
+                    "value": "/search?q=كريب ملكي"
+                },
+                {
+                    "id": "layout",
+                    "key": "80f5e978-2f97-5344-8204-acdaca3fa392",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "موضع الصورة",
+                    "options": [
+                        {
+                            "label": "الصورة في البداية",
+                            "value": "image-start",
+                            "key": "e6d14251-2d14-558e-99a1-c5371de59256"
+                        },
+                        {
+                            "label": "الصورة في النهاية",
+                            "value": "image-end",
+                            "key": "3942acd8-7c54-5e82-b30f-3508690d8640"
+                        }
+                    ],
+                    "value": "image-start",
+                    "selected": [
+                        {
+                            "label": "الصورة في البداية",
+                            "value": "image-start"
+                        }
+                    ]
+                },
+                {
+                    "id": "tone",
+                    "key": "18938828-3119-5e82-8a6d-06b751cba2cb",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "طابع القسم",
+                    "options": [
+                        {
+                            "label": "فاتح رملي (افتراضي)",
+                            "value": "light",
+                            "key": "50f0be87-731e-54ac-978a-de8bafdb38c8"
+                        },
+                        {
+                            "label": "داكن بلون العباءات",
+                            "value": "oud",
+                            "key": "183611f2-4df5-5d08-84e9-ed40acd0af30"
+                        }
+                    ],
+                    "value": "light",
+                    "selected": [
+                        {
+                            "label": "فاتح رملي (افتراضي)",
+                            "value": "light"
+                        }
+                    ]
+                },
+                {
+                    "id": "bg_color",
+                    "key": "87fe91e4-8f72-50f3-bac0-56fff67d9bf0",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون الخلفية للطابع الداكن",
+                    "value": "#1a120d"
+                }
+            ],
+            "is_default": true
+        },
+        {
+            "key": "b3468671-4832-5bc9-bdf0-93aa92fa9fbc",
+            "title": {
+                "ar": "منسّق تنسيق الإطلالة الكاملة - ديباج",
+                "en": "Gift set builder - Waqar"
+            },
+            "icon": "sicon-gift",
+            "path": "home.dibaj-look-builder",
+            "fields": [
+                {
+                    "id": "eyebrow",
+                    "key": "352342ad-aa3f-5589-9bf4-5e8a5ef91de2",
+                    "type": "string",
+                    "format": "text",
+                    "label": "عنوان صغير",
+                    "value": "تنسيق الإطلالة الكاملة"
+                },
+                {
+                    "id": "title",
+                    "key": "a64c1b23-5d5d-5250-983a-084700d62082",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان",
+                    "value": "نسّق هديتك بنفسك"
+                },
+                {
+                    "id": "subtitle",
+                    "key": "b8fcbe27-3f6e-5670-90f6-dd24d9ca9c85",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "الوصف",
+                    "value": "اختر الصندوق والأزياء واكتب رسالتك، ونغلّفها لك يدويًا."
+                },
+                {
+                    "id": "image",
+                    "key": "227fed32-22d0-50e5-b35d-6873ff77fb0c",
+                    "type": "string",
+                    "format": "image",
+                    "label": "صورة الصندوق",
+                    "value": ""
+                },
+                {
+                    "id": "boxes",
+                    "key": "452276da-92a2-5320-99ea-f321d2b51f3e",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "ألوان الصندوق",
+                    "item_label": "لون",
+                    "minLength": 1,
+                    "maxLength": 6,
+                    "value": [
+                        {
+                            "boxes.name": "عاجي",
+                            "boxes.color": "#efe6d6"
+                        },
+                        {
+                            "boxes.name": "رملي",
+                            "boxes.color": "#d9c4a3"
+                        },
+                        {
+                            "boxes.name": "عنّابي",
+                            "boxes.color": "#7a3340"
+                        }
+                    ],
+                    "fields": [
+                        {
+                            "id": "boxes.name",
+                            "key": "d3429713-fb52-5f5b-8bd9-16453ca7912c",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الاسم",
+                            "value": ""
+                        },
+                        {
+                            "id": "boxes.color",
+                            "key": "db05c742-6fa0-5d46-a028-54b8bb0c6e94",
+                            "type": "string",
+                            "format": "color",
+                            "label": "اللون",
+                            "value": ""
+                        }
+                    ]
+                },
+                {
+                    "id": "max_items",
+                    "key": "870a67da-7f43-5a0d-b626-294b8dceeffd",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "أقصى عدد أزياء في الصندوق",
+                    "options": [
+                        {
+                            "label": "2",
+                            "value": "2",
+                            "key": "74bb17cb-6c6d-5b83-b1e7-d425a1db15fe"
+                        },
+                        {
+                            "label": "3",
+                            "value": "3",
+                            "key": "9b9bbeab-2087-5047-90b1-54366854d597"
+                        },
+                        {
+                            "label": "4",
+                            "value": "4",
+                            "key": "7040c7a1-1a55-547b-9f7e-3b9b276e1b12"
+                        }
+                    ],
+                    "value": "3",
+                    "selected": [
+                        {
+                            "label": "3",
+                            "value": "3"
+                        }
+                    ]
+                },
+                {
+                    "id": "min_items",
+                    "key": "0bc64477-e72a-501c-bfef-5e6db6911081",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "أقل عدد لتفعيل الخصم",
+                    "options": [
+                        {
+                            "label": "1",
+                            "value": "1",
+                            "key": "8773ebb0-9b14-5518-98ce-bc8bc9fe9ee6"
+                        },
+                        {
+                            "label": "2",
+                            "value": "2",
+                            "key": "f1f0f71b-9cac-59d2-a81e-8f0b9742b12e"
+                        },
+                        {
+                            "label": "3",
+                            "value": "3",
+                            "key": "ba9944e9-dfd3-51a7-b30c-d2179562e7d9"
+                        }
+                    ],
+                    "value": "2",
+                    "selected": [
+                        {
+                            "label": "2",
+                            "value": "2"
+                        }
+                    ]
+                },
+                {
+                    "id": "products",
+                    "key": "43e89c24-4e1f-591e-8b3c-6ee5cdba1061",
+                    "label": "أزياء الصندوق (فارغة = أحدث المنتجات)",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "selected": [],
+                    "options": [],
+                    "source": "products",
+                    "value": [],
+                    "multichoice": true,
+                    "searchable": true
+                },
+                {
+                    "id": "items",
+                    "key": "44f5d7e1-2d1c-5c4c-adbb-c020fc1b8fa3",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "تخصيص الأزياء (اختياري)",
+                    "item_label": "قطعة",
+                    "minLength": 0,
+                    "maxLength": 8,
+                    "value": [],
+                    "fields": [
+                        {
+                            "id": "items.name",
+                            "key": "a4de301c-4525-5d13-b19b-3c7c92d792fb",
+                            "type": "string",
+                            "format": "text",
+                            "label": "اسم القطعة",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.image",
+                            "key": "cadf05d4-848a-5d49-aa21-41c9bb603fc6",
+                            "type": "string",
+                            "format": "image",
+                            "label": "الصورة",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.price",
+                            "key": "273052ef-f75a-5d45-b42b-e91c6af315b7",
+                            "type": "string",
+                            "format": "text",
+                            "label": "السعر",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.old",
+                            "key": "7444628a-39c2-5758-a9c6-829e596e63cc",
+                            "type": "string",
+                            "format": "text",
+                            "label": "السعر قبل الخصم",
+                            "value": ""
+                        }
+                    ]
+                }
+            ],
+            "is_default": true
+        },
+        {
+            "key": "761a29d0-acad-5711-9dfe-1181074f1ebf",
+            "title": {
+                "ar": "فلتر العائلات القطعةية - ديباج",
+                "en": "Scent family filter - Waqar"
+            },
+            "icon": "sicon-filter",
+            "path": "home.dibaj-fabric-filter",
+            "fields": [
+                {
+                    "id": "eyebrow",
+                    "key": "24dcff89-ac25-564a-b03d-48a90c7c04a5",
+                    "type": "string",
+                    "format": "text",
+                    "label": "عنوان صغير",
+                    "value": "تسوّق بالعائلة"
+                },
+                {
+                    "id": "title",
+                    "key": "b05f9602-11b1-5d12-b749-47e5bbeccf46",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان",
+                    "value": "تسوّقي حسب القماش"
+                },
+                {
+                    "id": "subtitle",
+                    "key": "86ac681d-5123-5d85-a348-7a3d08de71bd",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "الوصف",
+                    "value": "صفِّ أزياء المتجر حسب الرائحة التي تحبها بنقرة واحدة."
+                },
+                {
+                    "id": "show_all",
+                    "key": "5d5e1df2-4a57-55ac-9ae6-212979de9cf1",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار تبويب «الكل»",
+                    "value": true,
+                    "selected": true
+                },
+                {
+                    "id": "all_label",
+                    "key": "32421046-bf74-5a9c-8c9d-af8e20853df5",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص تبويب الكل",
+                    "value": "الكل"
+                },
+                {
+                    "id": "tabs",
+                    "key": "f5aedf39-520c-52e5-9057-bcab6de52116",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "العائلات",
+                    "item_label": "عائلة",
+                    "minLength": 1,
+                    "maxLength": 8,
+                    "value": [
+                        {
+                            "tabs.name": "كريب",
+                            "tabs.keyword": "كريب",
+                            "tabs.color": "#5b3a24",
+                            "tabs.caption": "دافئ وعميق: دهن العباءات والأزياء الشرقية.",
+                            "tabs.url": ""
+                        },
+                        {
+                            "tabs.name": "ورد",
+                            "tabs.keyword": "ورد",
+                            "tabs.color": "#9e4a5a",
+                            "tabs.caption": "الورد الطائفي بنفحات فاكهية ناعمة.",
+                            "tabs.url": ""
+                        },
+                        {
+                            "tabs.name": "مناسبات",
+                            "tabs.keyword": "مناسبات",
+                            "tabs.color": "#a86b2d",
+                            "tabs.caption": "مناسبات وفانيليا لأمسيات الشتاء.",
+                            "tabs.url": ""
+                        }
+                    ],
+                    "fields": [
+                        {
+                            "id": "tabs.name",
+                            "key": "cdca4ff5-7367-5114-a111-acfa78dff966",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الاسم",
+                            "value": ""
+                        },
+                        {
+                            "id": "tabs.keyword",
+                            "key": "df874a3f-ab2f-542c-bc55-6659a655da17",
+                            "type": "string",
+                            "format": "text",
+                            "label": "كلمة البحث في المنتجات",
+                            "value": ""
+                        },
+                        {
+                            "id": "tabs.color",
+                            "key": "6efd3086-6c33-5613-a42c-d44dc300176f",
+                            "type": "string",
+                            "format": "color",
+                            "label": "لون العائلة",
+                            "value": ""
+                        },
+                        {
+                            "id": "tabs.caption",
+                            "key": "aff1deb7-55b5-52cf-af01-1bd3f38bb873",
+                            "type": "string",
+                            "format": "text",
+                            "label": "وصف قصير",
+                            "value": ""
+                        },
+                        {
+                            "id": "tabs.url",
+                            "key": "7bba8ccc-fcf3-519d-955a-363e6286e463",
+                            "type": "string",
+                            "format": "text",
+                            "label": "رابط «عرض المزيد» (اختياري)",
+                            "value": ""
+                        }
+                    ]
+                },
+                {
+                    "id": "tab_style",
+                    "key": "e29cdba2-4c4c-5ace-a032-69957704c379",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "شكل التبويبات",
+                    "options": [
+                        {
+                            "label": "أزرار دائرية",
+                            "value": "pills",
+                            "key": "6b578c52-7875-5252-a22d-a66620420c50"
+                        },
+                        {
+                            "label": "خط سفلي",
+                            "value": "underline",
+                            "key": "f7100dfc-4399-5a32-8373-725f9e2e01a1"
+                        }
+                    ],
+                    "value": "pills",
+                    "selected": [
+                        {
+                            "label": "أزرار دائرية",
+                            "value": "pills"
+                        }
+                    ]
+                },
+                {
+                    "id": "limit",
+                    "key": "f09984e6-5925-514a-b83c-ce3eae556cb8",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "عدد المنتجات",
+                    "options": [
+                        {
+                            "label": "4 منتجات",
+                            "value": "4",
+                            "key": "052b5a6e-05ba-5abd-91cb-96e19851023a"
+                        },
+                        {
+                            "label": "6 منتجات",
+                            "value": "6",
+                            "key": "0b3719e0-e34a-500a-8b39-d5902828d51c"
+                        },
+                        {
+                            "label": "8 منتجات",
+                            "value": "8",
+                            "key": "5eb75adc-0e31-5af8-85c3-eb1d8363e631"
+                        },
+                        {
+                            "label": "12 منتجات",
+                            "value": "12",
+                            "key": "bc9a07d2-5763-5bc5-8cf3-15fbcc2793e2"
+                        }
+                    ],
+                    "value": "4",
+                    "selected": [
+                        {
+                            "label": "4 منتجات",
+                            "value": "4"
+                        }
+                    ]
+                },
+                {
+                    "id": "columns",
+                    "key": "2401019f-0c20-5269-ba42-6ee5b874355d",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "عدد الأعمدة في الكمبيوتر",
+                    "options": [
+                        {
+                            "label": "عمودان",
+                            "value": "2",
+                            "key": "9ee48444-48d6-5be3-8b20-425bd7ed4769"
+                        },
+                        {
+                            "label": "3 أعمدة",
+                            "value": "3",
+                            "key": "f0f0a250-9356-5d09-b429-55adbee47458"
+                        },
+                        {
+                            "label": "4 أعمدة",
+                            "value": "4",
+                            "key": "0083edde-535e-5e60-b944-fea3bd34b568"
+                        },
+                        {
+                            "label": "5 أعمدة",
+                            "value": "5",
+                            "key": "65a005c4-c74a-55c9-b8d1-eb98bf33fbc9"
+                        }
+                    ],
+                    "value": "4",
+                    "selected": [
+                        {
+                            "label": "4 أعمدة",
+                            "value": "4"
+                        }
+                    ]
+                },
+                {
+                    "id": "card_style",
+                    "key": "f4f505ad-1a01-5e58-b58b-140cf8c57d2d",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "شكل البطاقة",
+                    "options": [
+                        {
+                            "label": "قوس فاخر",
+                            "value": "arch",
+                            "key": "7e293929-fb05-5a25-adcb-bb0f40bf8344"
+                        },
+                        {
+                            "label": "حواف ناعمة",
+                            "value": "soft",
+                            "key": "a320dd51-3922-5b42-8280-59394c23bd85"
+                        },
+                        {
+                            "label": "إطار ذهبي",
+                            "value": "frame",
+                            "key": "aa3f5deb-85e0-53b4-9037-3ee89bfaaa51"
+                        }
+                    ],
+                    "value": "arch",
+                    "selected": [
+                        {
+                            "label": "قوس فاخر",
+                            "value": "arch"
+                        }
+                    ]
+                },
+                {
+                    "id": "show_notes",
+                    "key": "40e7f00b-1854-536e-b737-0c194f76f000",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار النفحات",
+                    "value": true,
+                    "selected": true
+                }
+            ],
+            "is_default": true
+        },
+        {
+            "key": "c0ca677a-3fdf-551a-b896-5de24fa45fb6",
+            "title": {
+                "ar": "دليل المناسبات - ديباج",
+                "en": "Occasions guide - Waqar"
+            },
+            "icon": "sicon-calendar",
+            "path": "home.dibaj-occasions",
+            "fields": [
+                {
+                    "id": "eyebrow",
+                    "key": "512bc76e-85db-559c-a3ff-a3e39d911d8c",
+                    "type": "string",
+                    "format": "text",
+                    "label": "عنوان صغير",
+                    "value": "دليل المناسبات"
+                },
+                {
+                    "id": "title",
+                    "key": "ebfc3e73-20f7-5eef-ab5f-890ca096b399",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان",
+                    "value": "لكل مناسبة قطعةها"
+                },
+                {
+                    "id": "subtitle",
+                    "key": "692d723f-fafe-58ee-9160-c67e0d3906e1",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "الوصف",
+                    "value": "اختر المناسبة، ونقترح عليك العائلات المناسبة وأزياءًا من المتجر."
+                },
+                {
+                    "id": "items",
+                    "key": "1b9a5eb0-dff4-5ef8-acca-fe4ebc91ab6d",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "المناسبات",
+                    "item_label": "مناسبة",
+                    "minLength": 1,
+                    "maxLength": 8,
+                    "value": [
+                        {
+                            "items.name": "العمل",
+                            "items.keyword": "عمل",
+                            "items.icon": "sicon-briefcase",
+                            "items.time": "صباحًا",
+                            "items.title": "حضور هادئ في المكتب",
+                            "items.text": "أزياء نظيفة لا تزاحم من حولك، تبقى قريبة منك طوال الدوام.",
+                            "items.families": "لينن صيفي، خشبي، زهري",
+                            "items.tip": "رشّتان على المعصم والرقبة تكفيان.",
+                            "items.image": "",
+                            "items.url": "/search?q=لينن صيفي"
+                        },
+                        {
+                            "items.name": "المساء",
+                            "items.keyword": "مساء",
+                            "items.icon": "sicon-moon",
+                            "items.time": "بعد المغرب",
+                            "items.title": "أمسية تُذكر",
+                            "items.text": "أزياء أعمق وأدفأ بالمناسبات والعباءات تليق بالعشاء واللقاءات.",
+                            "items.families": "مناسبات، كريب، شرقي",
+                            "items.tip": "ضع دهن العباءات أولًا ثم القطعة فوقه ليثبت أطول.",
+                            "items.image": "",
+                            "items.url": "/search?q=مناسبات"
+                        }
+                    ],
+                    "fields": [
+                        {
+                            "id": "items.name",
+                            "key": "edbe2242-8fd3-59a0-a415-b04546b7c63f",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الاسم",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.keyword",
+                            "key": "de8725c7-8d5a-5fca-a0e2-0d18788b34dc",
+                            "type": "string",
+                            "format": "text",
+                            "label": "كلمة المطابقة في وصف المنتج",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.icon",
+                            "key": "f6759cf1-c287-571a-b832-166bc9f2e589",
+                            "type": "string",
+                            "format": "text",
+                            "label": "أيقونة سلة (مثال: sicon-moon)",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.time",
+                            "key": "c6cfd8c7-7029-503f-baca-25ef9d173e61",
+                            "type": "string",
+                            "format": "text",
+                            "label": "توقيت قصير",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.title",
+                            "key": "9c7f2183-2d30-55e0-8d1c-a0206c8fd2dc",
+                            "type": "string",
+                            "format": "text",
+                            "label": "العنوان",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.text",
+                            "key": "d1f8ded3-ec05-5951-a7d9-277aa35a95ec",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الوصف",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.families",
+                            "key": "5e6df6e5-2bc0-5e14-838d-90c062ac99f1",
+                            "type": "string",
+                            "format": "text",
+                            "label": "العائلات المقترحة (مفصولة بفواصل)",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.tip",
+                            "key": "90c1c2af-b236-57cf-a796-a9ee06fd1cf9",
+                            "type": "string",
+                            "format": "text",
+                            "label": "نصيحة",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.image",
+                            "key": "6ba97afc-b396-5cef-ac12-a7cf6e3cb43e",
+                            "type": "string",
+                            "format": "image",
+                            "label": "الصورة",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.url",
+                            "key": "9d4e9752-fe06-5228-931b-6971db1d8704",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الرابط",
+                            "value": ""
+                        }
+                    ]
+                },
+                {
+                    "id": "show_picks",
+                    "key": "91fcec12-2166-5100-9d55-37af472266e6",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار منتجات مقترحة من المتجر",
+                    "value": true,
+                    "selected": true
+                },
+                {
+                    "id": "picks",
+                    "key": "6eaa27e8-d397-5bc6-b414-24937a2b9543",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "عدد المنتجات المقترحة",
+                    "options": [
+                        {
+                            "label": "2",
+                            "value": "2",
+                            "key": "ffc0c764-1cf8-5f34-95e3-aafaec103380"
+                        },
+                        {
+                            "label": "3",
+                            "value": "3",
+                            "key": "4da1c910-c7d0-5318-af65-37cc81129e9e"
+                        },
+                        {
+                            "label": "4",
+                            "value": "4",
+                            "key": "063ef545-fe29-52dc-b563-8e0026fc298e"
+                        }
+                    ],
+                    "value": "3",
+                    "selected": [
+                        {
+                            "label": "3",
+                            "value": "3"
+                        }
+                    ]
+                }
+            ],
+            "is_default": true
+        },
+        {
+            "key": "efb6ea7e-c505-562b-a15f-69d7c40cd131",
+            "title": {
+                "ar": "مقياس الثقل والانسيابية - ديباج",
+                "en": "Intensity & longevity guide - Waqar"
+            },
+            "icon": "sicon-chart",
+            "path": "home.dibaj-fabric-weight",
+            "fields": [
+                {
+                    "id": "eyebrow",
+                    "key": "358b7123-fe05-551c-afdd-61359c3c4d3f",
+                    "type": "string",
+                    "format": "text",
+                    "label": "عنوان صغير",
+                    "value": "مقياس الثقل والانسيابية"
+                },
+                {
+                    "id": "title",
+                    "key": "c4d3e506-3d7e-57a2-a2e5-55397ce3f8ed",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان",
+                    "value": "كم يدوم؟ وإلى أين يصل؟"
+                },
+                {
+                    "id": "subtitle",
+                    "key": "ab133bc5-bfd2-5504-868c-3809a5a6d506",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "الوصف",
+                    "value": "قارن دهن العباءات والجلابيات والأزياء بقوة الفوحان وساعات الثبات قبل أن تختار."
+                },
+                {
+                    "id": "items",
+                    "key": "32747587-c979-5d4d-a544-d88e8b0b5625",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "المنتجات",
+                    "item_label": "منتج",
+                    "minLength": 1,
+                    "maxLength": 8,
+                    "value": [],
+                    "fields": [
+                        {
+                            "id": "items.name",
+                            "key": "212a44c9-7732-5d9b-b14c-9e20b7f1918d",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الاسم",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.image",
+                            "key": "83901eec-077e-570c-af11-6c463838d317",
+                            "type": "string",
+                            "format": "image",
+                            "label": "الصورة",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.price",
+                            "key": "647fbac8-677e-55f0-a144-485d286c0211",
+                            "type": "string",
+                            "format": "text",
+                            "label": "السعر",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.url",
+                            "key": "06fd2bb5-fca7-5d3f-b759-c7cf5d47a9df",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الرابط",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.kind",
+                            "key": "d791b9d9-ac69-5ae7-aca4-f405dbcebcaf",
+                            "type": "string",
+                            "format": "text",
+                            "label": "النوع (كريب ملكي، جلابيات…)",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.intensity_level",
+                            "key": "8b694c98-1f7b-507e-b812-c7369ca2ac19",
+                            "type": "string",
+                            "format": "text",
+                            "label": "القوة 1-5",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.longevity",
+                            "key": "df1a1fce-c43a-573c-9319-9734b9e8056e",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الثبات 1-5",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.hours",
+                            "key": "96d09e3c-8ea5-53b7-9182-49700eb816b3",
+                            "type": "string",
+                            "format": "text",
+                            "label": "مدة الثبات (نص)",
+                            "value": ""
+                        }
+                    ]
+                },
+                {
+                    "id": "note",
+                    "key": "49948dbd-dfc6-538f-b915-53cc770aeeba",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "ملاحظة أسفل القسم",
+                    "value": "القيم تقديرية وتختلف حسب البشرة والطقس. تُقرأ تلقائيًا من سطري «الثبات» و«الفوحان» في وصف المنتج."
+                }
+            ],
+            "is_default": true
+        },
+        {
+            "key": "25afa31a-b11f-5e93-880c-499a5dd2635c",
+            "title": {
+                "ar": "مجموعة العينات - ديباج",
+                "en": "Discovery samples - Waqar"
+            },
+            "icon": "sicon-flask",
+            "path": "home.dibaj-size-care",
+            "fields": [
+                {
+                    "id": "badge",
+                    "key": "08b2c231-2da5-5d2b-a8fe-d9b9241fb46b",
+                    "type": "string",
+                    "format": "text",
+                    "label": "الشارة",
+                    "value": "جرّب قبل أن تقرر"
+                },
+                {
+                    "id": "title",
+                    "key": "e880dbf0-1642-5014-a142-de5f668765d1",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان",
+                    "value": "مجموعة الاكتشاف"
+                },
+                {
+                    "id": "text",
+                    "key": "57bc1be3-28e5-599f-8f1e-208cf7cf6cb4",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "الوصف",
+                    "value": "ست عيّنات من أشهر أزياءنا بحجم ٢ مل، وقيمتها تُخصم من أول قارورة كاملة تطلبها."
+                },
+                {
+                    "id": "image",
+                    "key": "243da492-e9fc-5a36-83e2-d6512dbc499d",
+                    "type": "string",
+                    "format": "image",
+                    "label": "الصورة (4:3)",
+                    "value": ""
+                },
+                {
+                    "id": "steps",
+                    "key": "d67f422e-f449-571b-b198-25c4f4ce65e5",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "الخطوات",
+                    "item_label": "خطوة",
+                    "minLength": 0,
+                    "maxLength": 4,
+                    "value": [
+                        {
+                            "steps.title": "اطلب المجموعة",
+                            "steps.text": "ست عيّنات في علبة أنيقة"
+                        },
+                        {
+                            "steps.title": "جرّبها على مهل",
+                            "steps.text": "عِش مع كل قطعة يومًا كاملًا"
+                        },
+                        {
+                            "steps.title": "اختر قارورتك",
+                            "steps.text": "واستخدم كود الخصم المرفق"
+                        }
+                    ],
+                    "fields": [
+                        {
+                            "id": "steps.title",
+                            "key": "fe3bbadd-06f2-5d00-b6d5-2b964b004361",
+                            "type": "string",
+                            "format": "text",
+                            "label": "العنوان",
+                            "value": ""
+                        },
+                        {
+                            "id": "steps.text",
+                            "key": "831a845c-0fa3-5c0e-9b84-9628bab6b138",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الوصف",
+                            "value": ""
+                        }
+                    ]
+                },
+                {
+                    "id": "price_label",
+                    "key": "4d079136-27b7-5f98-9867-1a9f69e54b48",
+                    "type": "string",
+                    "format": "text",
+                    "label": "السعر المعروض",
+                    "value": "٩٥ ر.س"
+                },
+                {
+                    "id": "product",
+                    "key": "7b7ce974-ef13-59ca-b419-96834219e198",
+                    "label": "منتج مجموعة العينات (يُضاف للسلة مباشرة)",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "selected": [],
+                    "options": [],
+                    "source": "products",
+                    "value": [],
+                    "multichoice": false,
+                    "searchable": true
+                },
+                {
+                    "id": "url",
+                    "key": "8bb19fe9-d846-5271-a5c9-8d78ddaa9b1d",
+                    "type": "string",
+                    "format": "text",
+                    "label": "رابط بديل للزر",
+                    "value": "/search?q=عينات"
+                },
+                {
+                    "id": "layout",
+                    "key": "76d0a9db-1977-5c21-9eca-8f7acca2b51b",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "موضع الصورة",
+                    "options": [
+                        {
+                            "label": "الصورة في النهاية",
+                            "value": "image-end",
+                            "key": "bec24ddc-fb16-59f9-b08f-5eedb19d0bc2"
+                        },
+                        {
+                            "label": "الصورة في البداية",
+                            "value": "image-start",
+                            "key": "c60859d7-d5c5-5331-81a4-7bbace80d8ed"
+                        }
+                    ],
+                    "value": "image-end",
+                    "selected": [
+                        {
+                            "label": "الصورة في النهاية",
+                            "value": "image-end"
+                        }
+                    ]
+                },
+                {
+                    "id": "bg_color",
+                    "key": "83a52d2e-dee4-54a3-8702-bfc1c73b66f9",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون الخلفية",
+                    "value": "#ece2d3"
+                }
+            ],
+            "is_default": true
+        },
+        {
+            "key": "433619fa-b2d5-57b2-98c3-639685cd00dd",
+            "title": {
+                "ar": "وكريب المتجر - ديباج",
+                "en": "Store promises - Waqar"
+            },
+            "icon": "sicon-shield-check",
+            "path": "home.dibaj-promise",
+            "fields": [
+                {
+                    "id": "layout",
+                    "key": "9d2077a5-1763-56fa-b376-e2cd6e810a2b",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "الشكل",
+                    "options": [
+                        {
+                            "label": "سطر بفواصل ذهبية",
+                            "value": "line",
+                            "key": "96ac56f3-fb31-5dd3-a6b1-f5a36f7039dc"
+                        },
+                        {
+                            "label": "بطاقات",
+                            "value": "cards",
+                            "key": "4af0566f-66c3-56ee-99c8-3e5a7f16b89c"
+                        }
+                    ],
+                    "value": "line",
+                    "selected": [
+                        {
+                            "label": "سطر بفواصل ذهبية",
+                            "value": "line"
+                        }
+                    ]
+                },
+                {
+                    "id": "items",
+                    "key": "752003b6-f9e0-538f-8c9c-543ad4241736",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "الوكريب",
+                    "item_label": "وعد",
+                    "minLength": 1,
+                    "maxLength": 6,
+                    "value": [
+                        {
+                            "items.icon": "sicon-shield-check",
+                            "items.title": "أصلي ١٠٠٪",
+                            "items.text": "من المصدر مباشرة"
+                        },
+                        {
+                            "items.icon": "sicon-gift",
+                            "items.title": "تغليف هدايا",
+                            "items.text": "مجاني مع بطاقة"
+                        },
+                        {
+                            "items.icon": "sicon-shipping-fast",
+                            "items.title": "شحن سريع",
+                            "items.text": "لكل مدن المملكة"
+                        }
+                    ],
+                    "fields": [
+                        {
+                            "id": "items.icon",
+                            "key": "7c878973-8f46-5592-8cd6-cd038f7b57b2",
+                            "type": "string",
+                            "format": "text",
+                            "label": "أيقونة سلة (مثال: sicon-gift)",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.title",
+                            "key": "4581fd25-555b-5d20-a491-13d42e5da01f",
+                            "type": "string",
+                            "format": "text",
+                            "label": "العنوان",
+                            "value": ""
+                        },
+                        {
+                            "id": "items.text",
+                            "key": "501d5df0-2b46-5b1e-b9f7-47017f643d68",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الوصف",
+                            "value": ""
+                        }
+                    ]
+                }
+            ],
+            "is_default": true
+        }
+    ],
+    "type": "react",
+    "groups": [
+        {
+            "id": "header",
+            "icon": "sicon-add_row_before",
+            "type": "header",
+            "label": "Header"
+        },
+        {
+            "id": "footer",
+            "icon": "sicon-add_row_after",
+            "type": "footer",
+            "label": "Footer"
+        }
+    ]
+}
