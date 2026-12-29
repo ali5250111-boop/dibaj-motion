@@ -7,12 +7,12 @@ type Bag = Record<string, unknown>;
 const img = (name: string) => `/images/dibaj-${name}.jpg`;
 
 export const SAMPLE_PRODUCTS: Bag[] = [
-  { name: 'عباية كريب ملكي بقصّة بشت', price: '490', image: img('p1'), notes: 'كريب ملكي، قصّة انسيابية، طرحة مطابقة', concentration: 'كريب ملكي', size: '54', family: 'كريب ملكي', occasion: 'مناسبات', intensity: 'انسيابي', badge: 'الأكثر طلبًا' },
-  { name: 'عباية حرير طبيعي بتطريز ناعم', price: '640', old: '720', image: img('p2'), notes: 'حرير طبيعي، تطريز يدوي، ياقة كلاسيكية', concentration: 'حرير', size: '56', family: 'حرير', occasion: 'سهرات', intensity: 'ناعم' },
-  { name: 'عباية يومية بلينن صيفي بارد', price: '340', image: img('p3'), notes: 'لينن فاخر، أكمام واسعة، خفيف للنهار', concentration: 'لينن', size: '52', family: 'لينن', occasion: 'يومي', intensity: 'خفيف' },
-  { name: 'جلابية استقبال بتفاصيل ذهبية', price: '580', image: img('p4'), notes: 'شيفون حريري، تطريز شامبين، بطانة كاملة', concentration: 'شيفون', size: '56', family: 'مناسبات', occasion: 'مناسبات', intensity: 'متوسط', badge: 'جديد' },
-  { name: 'عباية رسمية للدوام بقصّة مستقيمة', price: '390', image: img('p5'), notes: 'كريب ياباني، مقاوم للتجعد، جيوب جانبية', concentration: 'كريب ياباني', size: '54', family: 'كريب ملكي', occasion: 'دوام', intensity: 'ثابت' },
-  { name: 'طقم عباية وفستان داخلي متكامل', price: '760', image: img('p6'), notes: 'كريب وحرير، قطعة داخلية ناعمة، تغليف فاخر', concentration: 'طقم فاخر', size: '58', family: 'حرير', occasion: 'سهرات', intensity: 'فاخر', badge: 'إصدار محدود' },
+  { name: 'عباية كريب ملكي بتطريز ناعم', price: '490', image: img('p2'), notes: 'كريب ملكي، قصّة انسيابية، طرحة مطابقة', concentration: 'كريب ملكي', size: '54', family: 'كريب ملكي', occasion: 'مناسبات', intensity: 'انسيابي', badge: 'الأكثر طلبًا' },
+  { name: 'فستان سهرة حريري انسيابي', price: '640', old: '720', image: img('p1'), notes: 'حرير طبيعي، تطريز يدوي، ياقة كلاسيكية', concentration: 'حرير', size: '56', family: 'حرير', occasion: 'سهرات', intensity: 'ناعم' },
+  { name: 'طقم كارديغان يومي فاخر', price: '340', image: img('p3'), notes: 'لينن فاخر، أكمام واسعة، خفيف للنهار', concentration: 'لينن', size: '52', family: 'لينن', occasion: 'يومي', intensity: 'خفيف' },
+  { name: 'حقيبة يد جلدية كلاسيكية', price: '580', image: img('p4'), notes: 'شيفون حريري، تطريز شامبين، بطانة كاملة', concentration: 'شيفون', size: '56', family: 'مناسبات', occasion: 'مناسبات', intensity: 'متوسط', badge: 'جديد' },
+  { name: 'فستان ميدي يومي بحزام', price: '390', image: img('p5'), notes: 'كريب ياباني، مقاوم للتجعد، جيوب جانبية', concentration: 'كريب ياباني', size: '54', family: 'كريب ملكي', occasion: 'دوام', intensity: 'ثابت' },
+  { name: 'حذاء كعب كلاسيكي للمناسبات', price: '420', image: img('p6'), notes: 'كريب وحرير، قطعة داخلية ناعمة، تغليف فاخر', concentration: 'طقم فاخر', size: '58', family: 'حرير', occasion: 'سهرات', intensity: 'فاخر', badge: 'إصدار محدود' },
 ];
 
 export const showcase: { kind: string; data: Bag }[] = [
