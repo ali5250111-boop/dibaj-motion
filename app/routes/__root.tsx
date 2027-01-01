@@ -11,6 +11,7 @@ import { TanStackRouterDevtools } from '@tanstack/react-router-devtools';
 import themeTranslations from 'virtual:twilight/theme-translations';
 import devSchema from 'virtual:twilight/schema';
 import { ThemeLayout } from '../components/layout/ThemeLayout';
+import { applyStoreBranding } from '../lib/store-brand';
 import { SallaSearch } from '@salla.sa/twilight-components-react/search';
 import { HOME_ROUTE_ID, PRODUCT_ROUTE_ID } from '../lib/routeIds';
 import appCssUrl from '../styles/app.css?url';
@@ -38,6 +39,11 @@ const CRITICAL_CSS = {
 
 function RootComponent() {
   const ctx = getTwilightContext();
+  try {
+    applyStoreBranding(ctx.settings);
+  } catch {
+    // The engine renders the unavailable-store page when settings could not be loaded.
+  }
   return (
     <html lang={ctx.locale} dir={ctx.dir} suppressHydrationWarning>
       <head>

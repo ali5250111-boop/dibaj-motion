@@ -14,6 +14,7 @@ import { createPortal } from 'react-dom';
 import { useQuery } from '@tanstack/react-query';
 import { useTranslation } from '@salla.sa/twilight-theme-engine/i18n';
 import { useTwilight } from '@salla.sa/twilight-theme-engine/providers';
+import { displayStoreName } from '../../lib/store-brand';
 import { Image, Link } from '@salla.sa/twilight-theme-engine/common';
 import { menu } from '@salla.sa/twilight-theme-engine/api/menu';
 import type { MenuItem } from '@salla.sa/twilight-theme-engine/types';
@@ -209,8 +210,8 @@ interface NavHeadProps {
 /** Shared drawer header — a back control (once drilled in), the store logo, close. */
 function NavHead({ canGoBack, onBack, onClose }: NavHeadProps) {
   const { t } = useTranslation();
-  const { store } = useTwilight();
-  const storeName = store?.name || 'Store';
+  const { store, theme } = useTwilight();
+  const storeName = displayStoreName(store, theme);
   return (
     <div className="site-nav-drawer__head">
       <div className="site-nav-drawer__head-start">

@@ -1,10 +1,22 @@
 import { hookRegistry, HookName, type HookContext } from '@salla.sa/twilight-theme-engine/hooks';
 import type { Product } from '@salla.sa/twilight-theme-engine/types';
+import { displayStoreName } from '../lib/store-brand';
+import { useTwilight } from '@salla.sa/twilight-theme-engine/providers';
 import { AddProductToast } from '../components/cart';
 import { DigitalFilesSettings } from '../components/product';
 import { MadeWithSalla } from '@salla.sa/twilight-theme-engine/layout';
 import { AnnouncementBar, FooterNewsletter, ThemeProductExtras } from '../components/common/ThemeExtras';
 import { ProductTrustStrip } from '../components/perfume/PerfumeBlocks';
+
+function CopyrightStoreName({ storeName }: { storeName?: string }) {
+  const { store, theme } = useTwilight();
+  return (
+    <>
+      {displayStoreName(storeName ? { name: storeName } : store, theme)}
+      <MadeWithSalla className="ms-2" />
+    </>
+  );
+}
 
 export function registerThemeHooks() {
   hookRegistry.register('header:start', () => <AnnouncementBar />);
@@ -12,10 +24,7 @@ export function registerThemeHooks() {
   hookRegistry.register(HookName.PRODUCT_START, () => <ProductTrustStrip />);
 
   hookRegistry.register('copyright', (ctx: { storeName?: string }) => (
-    <>
-      {ctx?.storeName ?? null}
-      <MadeWithSalla className="ms-2" />
-    </>
+    <CopyrightStoreName storeName={ctx?.storeName} />
   ));
 
   // Register AddProductToast at body:end hook slot. Default on (twilight.json

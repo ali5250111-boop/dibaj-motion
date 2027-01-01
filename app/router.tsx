@@ -30,6 +30,8 @@ import {
 } from './components/home/FeaturedProducts';
 import { PhotosSliderWithText } from './components/home/PhotosSliderWithText';
 import { registerThemeHooks } from './hooks';
+import { applyStoreBranding, cleanBrandHead } from './lib/store-brand';
+import { getTwilightContext } from '@salla.sa/twilight-theme-engine/tanstack';
 import { ProductListSkeleton } from './components/product/ProductListSkeleton';
 
 const ProductListPage = lazy(() =>
@@ -147,6 +149,70 @@ registerHomeComponentConfig({
 // SSR creates fresh instances per request via getRouter()
 let clientRouter: ReturnType<typeof createRouter> | null = null;
 
+type AnyFn = (this: unknown, ...args: any[]) => any;
+type SettingsData = { store?: unknown; theme?: unknown };
+
+function currentSettings(): unknown {
+  try {
+    return getTwilightContext().settings;
+  } catch {
+    return undefined;
+  }
+}
+
+function normalizeSettingsQuery(data: unknown): void {
+  if (!data || typeof data !== 'object') return;
+  const record = data as SettingsData;
+  if (record.store && record.theme) applyStoreBranding(record);
+}
+
+/** Normalize store branding as soon as the root loads, and sanitize every route's metadata. */
+function installStoreBranding(router: ReturnType<typeof createRouter>) {
+  // Routes are shared between SSR requests; wrappers read request data from their arguments.
+  router.options.context?.queryClient?.getQueryCache().subscribe((event: { type: string; action?: { type: string }; query: { state: { data: unknown } } }) => {
+    if (event.type === 'updated' && event.action?.type === 'success') {
+      normalizeSettingsQuery(event.query.state.data);
+    }
+  });
+
+  const routes = router.routesById as Record<string, any>;
+  for (const route of Object.values(routes)) {
+    const options = route?.options;
+    if (!options || options.__storeBranding) continue;
+    options.__storeBranding = true;
+
+    if (route.isRoot || route.id === '__root__') {
+      const beforeLoad = options.beforeLoad as AnyFn | undefined;
+      if (typeof beforeLoad === 'function') {
+        options.beforeLoad = async function (this: unknown, ...args: any[]) {
+          const result = await beforeLoad.apply(this, args);
+          applyStoreBranding(result?.settings);
+          applyStoreBranding(currentSettings());
+          const cache = args[0]?.context?.queryClient?.getQueryCache();
+          for (const query of cache?.getAll() ?? []) normalizeSettingsQuery(query.state.data);
+          return result;
+        };
+      }
+    }
+
+    const head = options.head as AnyFn | undefined;
+    if (typeof head === 'function') {
+      options.head = function (this: unknown, ...args: any[]) {
+        const rootMatch = args[0]?.matches?.[0];
+        const matchSettings = rootMatch?.__beforeLoadContext?.settings ?? rootMatch?.context?.settings;
+        applyStoreBranding(matchSettings);
+        applyStoreBranding(currentSettings());
+        const settings = () => currentSettings() ?? matchSettings;
+        const result = head.apply(this, args);
+        if (result && typeof result.then === 'function') {
+          return result.then((value: unknown) => cleanBrandHead(value, settings()));
+        }
+        return cleanBrandHead(result, settings());
+      };
+    }
+  }
+}
+
 // TanStack Start expects getRouter() for SSR compatibility
 export function getRouter() {
   // On client: reuse existing router to preserve QueryClient cache
@@ -156,6 +222,7 @@ export function getRouter() {
 
   // On SSR or first client load: create new router
   const router = createRouter(routeTree);
+  installStoreBranding(router);
 
   // Cache for client-side
   if (typeof window !== 'undefined') {
