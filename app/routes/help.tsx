@@ -1,4 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router';
+import { BlockHookSlot } from '../components/common';
 
 const HELP = `# دليل استخدام ثيم ديباج | Dibaj Theme Guide
 
@@ -26,8 +27,12 @@ export const Route = createFileRoute('/{-$locale}/help')({
 
 function HelpPage() {
   return (
-    <article className="x-sec" style={{ paddingTop: '2rem', paddingBottom: '4rem', maxWidth: '760px', marginInline: 'auto', paddingInline: '1.25rem', lineHeight: 1.8 }}>
+    <>
+      {/* Same app hook placement as the original informative page (`page-single`): partner apps inject here. */}
+      <BlockHookSlot name="information_page.information_page" wrapper="s-information-page" className="!mt-0" />
+      <article className="x-sec" style={{ paddingTop: '2rem', paddingBottom: '4rem', maxWidth: '760px', marginInline: 'auto', paddingInline: '1.25rem', lineHeight: 1.8 }}>
       <pre style={{ whiteSpace: 'pre-wrap', fontFamily: 'inherit' }}>{HELP}</pre>
-    </article>
+      </article>
+    </>
   );
 }

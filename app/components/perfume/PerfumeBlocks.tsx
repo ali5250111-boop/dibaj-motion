@@ -31,7 +31,7 @@ import { PLUS_BLOCKS } from './PerfumePlus';
 
 type Bag = Record<string, unknown>;
 export const THEME_KEY = 'dibaj';
-export const IMG = (name: string) => `/images/dibaj-${name}.jpg`;
+export const IMG = (name: string) => `/images/dibaj-${name}.webp`;
 export const PHOTOS = [1, 2, 3, 4, 5, 6].map((n) => IMG(`p${n}`));
 
 /* ---------------------------------------------------------------- value helpers */
@@ -215,8 +215,8 @@ function Hero({ data }: { data: Bag }) {
   const notes = splitList(text(data.notes));
   const image = text(data.image) || IMG('hero');
   const mobile = text(data.image_mobile);
-  const videoUrl = text(data.video_url, '/images/dibaj-hero.mp4');
-  const videoMobile = text(data.video_mobile, '/images/dibaj-hero-m.mp4');
+  const videoUrl = text(data.video_url, 'https://cdn.jsdelivr.net/gh/ali5250111-boop/dibaj-motion@2a59411/public/images/dibaj-hero.mp4');
+  const videoMobile = text(data.video_mobile, 'https://cdn.jsdelivr.net/gh/ali5250111-boop/dibaj-motion@2a59411/public/images/dibaj-hero-m.mp4');
   return (
     <section
       className={`pf-hero pf-hero--${layout}${light ? ' pf-hero--light' : ''}${useVideo ? ' pf-hero--video' : ''} pf-hero--h-${height} pf-hero--ov-${overlay} pf-hero--align-${text(data.align, 'start')}`}

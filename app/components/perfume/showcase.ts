@@ -4,7 +4,7 @@
  * storefront look consistent. Product rows are replaced by real store products on live stores.
  */
 type Bag = Record<string, unknown>;
-const img = (name: string) => `/images/dibaj-${name}.jpg`;
+const img = (name: string) => `/images/dibaj-${name}.webp`;
 
 export const SAMPLE_PRODUCTS: Bag[] = [
   { name: 'عباية كريب ملكي بتطريز ناعم', price: '490', image: img('p2'), notes: 'كريب ملكي، قصّة انسيابية، طرحة مطابقة', concentration: 'كريب ملكي', size: '54', family: 'كريب ملكي', occasion: 'مناسبات', intensity: 'انسيابي', badge: 'الأكثر طلبًا' },
@@ -20,8 +20,8 @@ export const showcase: { kind: string; data: Bag }[] = [
     kind: 'hero',
     data: {
       video: true,
-      video_url: '/images/dibaj-hero.mp4',
-      video_mobile: '/images/dibaj-hero-m.mp4',
+      video_url: 'https://cdn.jsdelivr.net/gh/ali5250111-boop/dibaj-motion@2a59411/public/images/dibaj-hero.mp4',
+      video_mobile: 'https://cdn.jsdelivr.net/gh/ali5250111-boop/dibaj-motion@2a59411/public/images/dibaj-hero-m.mp4',
       layout: 'cinema',
       height: 'tall',
       overlay: 'medium',

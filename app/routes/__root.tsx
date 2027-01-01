@@ -11,6 +11,7 @@ import { TanStackRouterDevtools } from '@tanstack/react-router-devtools';
 import themeTranslations from 'virtual:twilight/theme-translations';
 import devSchema from 'virtual:twilight/schema';
 import { ThemeLayout } from '../components/layout/ThemeLayout';
+import { SallaSearch } from '@salla.sa/twilight-components-react/search';
 import { HOME_ROUTE_ID, PRODUCT_ROUTE_ID } from '../lib/routeIds';
 import appCssUrl from '../styles/app.css?url';
 import homeCriticalCss from '../styles/critical.scss?inline';
@@ -63,6 +64,9 @@ function RootComponent() {
         >
           <Outlet />
         </TwilightProvider>
+        {/* Search modal lives in the root layout (not only in the header), as in the classic
+            master layout, so search keeps working when the header is hidden in the app webview. */}
+        <SallaSearch suppressHydrationWarning />
         <TanStackRouterDevtools position="bottom-right" />
         {DevSettingsWidget && (
           <Suspense fallback={null}>
