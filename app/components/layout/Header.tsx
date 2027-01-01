@@ -5,6 +5,7 @@ import { SallaUserMenu } from '@salla.sa/twilight-components-react/user-menu';
 import { SallaCartSummary } from '@salla.sa/twilight-components-react/cart-summary';
 import { useTwilight } from '@salla.sa/twilight-theme-engine/providers';
 import { settingValue } from '../../lib/store-bind';
+import { displayStoreName, displayStoreDescriptionHtml } from '../../lib/store-brand';
 import { useTranslation } from '@salla.sa/twilight-theme-engine/i18n';
 import { HookSlot } from '@salla.sa/twilight-theme-engine/hooks';
 import { Image } from '@salla.sa/twilight-theme-engine/common';
@@ -61,7 +62,7 @@ function ScopeButton({ label }: { label: string }) {
 /** Store name, description and social links, under the main bar. The store's
  *  phone and email are in the footer, under its description. */
 function HeaderIntro({ isHomePage }: { isHomePage: boolean }) {
-  const { store } = useTwilight();
+  const { store, theme } = useTwilight();
   // The page's `<h1>` on home. `isHomePage` is the route match, which the server
   // and the client agree on (unlike `useIsHome()`, e.g. on a 404), so the `<h1>`
   // is in the SSR HTML without a hydration mismatch.
@@ -71,12 +72,12 @@ function HeaderIntro({ isHomePage }: { isHomePage: boolean }) {
   return (
     <div className="site-header__intro">
       <div className="container site-header__intro-inner">
-        <Title className="site-header__intro-title">{store?.name}</Title>
+        <Title className="site-header__intro-title">{displayStoreName(store, theme)}</Title>
         {store?.description && (
           <div
             className="site-header__intro-text"
             // Merchant-authored HTML, mirrors the Twig theme's `store.description|raw`.
-            dangerouslySetInnerHTML={{ __html: store.description }}
+            dangerouslySetInnerHTML={{ __html: displayStoreDescriptionHtml(store, theme) }}
           />
         )}
         {/* The slot reserves the loaded row's space in the SSR HTML (header.scss). */}
@@ -269,7 +270,7 @@ export function Header({ navOpen: navOpenProp, onNavOpenChange }: HeaderProps = 
               />
               {/* With no intro row, the home page's only `<h1>` is the store name here,
                   as in the engine Header. */}
-              <BrandName className="sr-only">{store?.name || 'Store'}</BrandName>
+              <BrandName className="sr-only">{displayStoreName(store, theme)}</BrandName>
             </a>
 
             {isDefaultLayout && (

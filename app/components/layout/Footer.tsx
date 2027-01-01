@@ -15,6 +15,12 @@ import { MadeWithSalla } from '@salla.sa/twilight-theme-engine/layout';
 import { menu } from '@salla.sa/twilight-theme-engine/api/menu';
 import { WaqarNewsletter } from '../common/ThemeExtras';
 import { labelHref, useStoreCategories } from '../../lib/store-categories';
+import {
+  brandDescription,
+  displayStoreDescriptionHtml,
+  displayStoreName,
+  isPlaceholderStoreText,
+} from '../../lib/store-brand';
 
 /** Salla's value-added-tax badge icon (70×70, CDN-resized) — a platform
  *  asset shared by every store, not specific to any one theme. */
@@ -204,20 +210,24 @@ function FooterApps({ className }: { className: string }) {
 
 /** The logo link, same shape in both layouts -- only its own spacing differs. */
 function FooterLogo({ className }: { className: string }) {
-  const { store } = useTwilight();
+  const { store, theme } = useTwilight();
   return (
     <Link
       to="/"
       className={`store-footer__logo inline-flex items-center m-0 transition-opacity hover:opacity-75 ${className}`}
     >
-      <Image
-        src={store.logo}
-        alt={store.name || 'Store'}
-        width={150}
-        height={44}
-        objectFit="contain"
-        className="h-11 w-auto max-w-[180px]"
-      />
+      {store.logo ? (
+        <Image
+          src={store.logo}
+          alt={displayStoreName(store, theme)}
+          width={150}
+          height={44}
+          objectFit="contain"
+          className="h-11 w-auto max-w-[180px]"
+        />
+      ) : (
+        <span className="text-xl font-bold">{displayStoreName(store, theme)}</span>
+      )}
     </Link>
   );
 }
@@ -225,12 +235,12 @@ function FooterLogo({ className }: { className: string }) {
 /** Merchant-authored description HTML -- mirrors the Twig theme's
  *  `store.description|raw`. Renders nothing when the store has none set. */
 function FooterDescription({ className }: { className: string }) {
-  const { store } = useTwilight();
+  const { store, theme } = useTwilight();
   if (!store.description) return null;
   return (
     <div
       className={`store-footer__desc opacity-80 ${className}`}
-      dangerouslySetInnerHTML={{ __html: store.description }}
+      dangerouslySetInnerHTML={{ __html: displayStoreDescriptionHtml(store, theme) }}
     />
   );
 }
@@ -398,12 +408,12 @@ export function ClassicFooter({ inSheet = false }: FooterProps = {}) {
         <span className={`text-sm copyright-text ${isDark ? 'text-gray-400' : 'text-gray-700'}`}>
           <HookSlot
             name="copyright"
-            context={{ storeName: store.name }}
+            context={{ storeName: displayStoreName(store, theme) }}
             fallback={
               <>
                 {t('blocks.footer.copyright', 'All rights reserved')}{' '}
                 <Link to="/" className="transition-opacity hover:opacity-75 hover:text-primary">
-                  {store.name}
+                  {displayStoreName(store, theme)}
                 </Link>{' '}
                 © {year}
                 <MadeWithSalla className="ms-2" />
@@ -435,18 +445,6 @@ const sv = (value: unknown, fallback = ''): string => {
 };
 const sf = (value: unknown, fallback: boolean) => (typeof value === 'boolean' ? value : value === 'false' || value === 0 ? false : value === 'true' || value === 1 ? true : fallback);
 
-/** True when the text is empty or Salla's demo-store placeholder («متجر تجريبي - Demo Store»). */
-function isDemoStoreText(value: string): boolean {
-  const plain = value
-    .replace(/<[^>]*>/g, ' ')
-    .replace(/&nbsp;/gi, ' ')
-    .replace(/\s+/g, ' ')
-    .trim()
-    .toLowerCase();
-  if (!plain) return true;
-  return plain.includes('متجر تجريبي') || plain.includes('demo store');
-}
-
 function WaqarFooter() {
   const { store, theme } = useTwilight();
   const { t } = useTranslation();
@@ -466,13 +464,12 @@ function WaqarFooter() {
     .map((x) => x.trim())
     .filter(Boolean)
     .slice(0, 8);
-  // Salla's demo stores ship the placeholder description «متجر تجريبي - Demo Store»;
-  // show «متجر ديباج» instead of it. A merchant's own footer text / description is kept.
+  // Use the theme's brand description when the store has no real description.
   const customAbout = sv(s.dibaj_footer_about);
   const storeDesc = typeof store?.description === 'string' ? store.description : '';
-  const customOk = Boolean(customAbout) && !isDemoStoreText(customAbout);
-  const aboutHtml = customOk ? '' : !isDemoStoreText(storeDesc) ? storeDesc : '';
-  const about = customOk ? customAbout : 'متجر ديباج';
+  const customOk = !isPlaceholderStoreText(customAbout);
+  const aboutHtml = !customOk && !isPlaceholderStoreText(storeDesc) ? displayStoreDescriptionHtml(store, theme) : '';
+  const about = customOk ? customAbout : brandDescription(theme);
   const year = new Date().getFullYear();
   return (
     <footer className={`wq-footer wq-footer--${layout} wq-footer--tone-${tone}`} suppressHydrationWarning>
@@ -491,7 +488,11 @@ function WaqarFooter() {
       <div className="wq-footer__main">
         <div className="wq-footer__brand">
           <Link to="/" className="wq-footer__logo">
-            <Image src={store.logo} alt={store.name || 'Store'} width={150} height={60} objectFit="contain" />
+            {store.logo ? (
+              <Image src={store.logo} alt={displayStoreName(store, theme)} width={150} height={60} objectFit="contain" />
+            ) : (
+              <span className="text-xl font-bold">{displayStoreName(store, theme)}</span>
+            )}
           </Link>
           {aboutHtml ? (
             <div className="wq-footer__about" dangerouslySetInnerHTML={{ __html: aboutHtml }} />
@@ -527,10 +528,10 @@ function WaqarFooter() {
         <span className="copyright-text">
           <HookSlot
             name="copyright"
-            context={{ storeName: store.name }}
+            context={{ storeName: displayStoreName(store, theme) }}
             fallback={
               <>
-                {t('blocks.footer.copyright', 'All rights reserved')} {store.name} © {year}
+                {t('blocks.footer.copyright', 'All rights reserved')} {displayStoreName(store, theme)} © {year}
                 <MadeWithSalla className="ms-2" />
               </>
             }
