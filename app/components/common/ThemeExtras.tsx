@@ -238,7 +238,7 @@ export function WaqarNewsletter() {
     <section className={`wq-news wq-news--${tone}`} aria-labelledby="wq-news-title">
       <div className="wq-news__copy">
         <span className="wq-news__eyebrow">{text(settings.dibaj_news_eyebrow, 'نادي ديباج')}</span>
-        <h2 id="wq-news-title">{text(settings.footer_newsletter_title, 'كن أول من يشمّ الجديد')}</h2>
+        <h2 id="wq-news-title">{text(settings.footer_newsletter_title, 'كوني أول من يكتشف تشكيلاتنا الجديدة')}</h2>
         <p>{text(settings.footer_newsletter_text, 'مجموعات الأزياء والعباءات الجديدة وإصدارات المواسم تصلكِ قبل الجميع.')}</p>
       </div>
       {sent ? (

@@ -7,7 +7,7 @@
 import { useState } from 'react';
 import type { Product } from '@salla.sa/twilight-theme-engine/types';
 import { addToCart, productImage, productPrice, productUrl, useStoreProducts } from '../../lib/store-bind';
-import { concentrationOf, parseFragrance, pricePerUnit, sizeOf } from './fragrance';
+import { parseFragrance, pricePerUnit, sizeOf } from './fragrance';
 
 type Bag = Record<string, unknown>;
 
@@ -66,12 +66,13 @@ export function FragranceProfilePanel({ product, settings }: { product: Product;
   const bag = product as unknown as Bag;
   const description = text(bag.description) || text(bag.subtitle);
   const profile = flag(settings.dibaj_pp_details, true) ? parseFragrance(description) : null;
-  const conc = concentrationOf(product.name, text(bag.subtitle), description);
+  const fabric = parseFragrance(description)?.top[0];
+  const conc = fabric ? { label: fabric, code: '' } : null;
   const size = sizeOf(product.name, text(bag.subtitle), description);
   const perMl = pricePerUnit(productPrice(product).price, size);
   const showFacts = flag(settings.dibaj_pp_facts, true) && (conc || size);
   const showGift = flag(settings.dibaj_pp_gift, true);
-  const [message, setMessage] = useState(text(settings.gift_default_message, 'عطرٌ يليق بك'));
+  const [message, setMessage] = useState(text(settings.gift_default_message, 'هدية أنيقة تليق بكِ'));
   const [state, setState] = useState<'' | 'busy' | 'done'>('');
   const wrap = async () => {
     if (state === 'busy' || !product.id) return;
@@ -93,9 +94,9 @@ export function FragranceProfilePanel({ product, settings }: { product: Product;
         <dl className="pf-facts">
           {conc ? (
             <div>
-              <dt>التركيز</dt>
+              <dt>الخامة</dt>
               <dd>
-                {conc.label} <bdi>{conc.code}</bdi>
+                {conc.label}
               </dd>
             </div>
           ) : null}
@@ -136,8 +137,8 @@ export function FragranceProfilePanel({ product, settings }: { product: Product;
 
       {profile && (profile.longevity || profile.sillage) ? (
         <div className="pf-meters">
-          {profile.longevity ? <Meter label="الثبات" value={profile.longevity} low="ساعات" high="طوال اليوم" /> : null}
-          {profile.sillage ? <Meter label="الفوحان" value={profile.sillage} low="قريب" high="يملأ المكان" /> : null}
+          {profile.longevity ? <Meter label="ثقل القماش" value={profile.longevity} low="خفيف" high="ثقيل" /> : null}
+          {profile.sillage ? <Meter label="الانسيابية" value={profile.sillage} low="متماسك" high="انسيابي جدًا" /> : null}
         </div>
       ) : null}
 
