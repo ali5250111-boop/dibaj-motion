@@ -40,9 +40,9 @@ function NotesSpotlight({ data }: { data: Bag }) {
   const product = (live?.__product ?? null) as unknown as Bag | null;
   const parsed = product ? parseFragrance(product.description) : null;
   const tiers = [
-    { key: 'top', label: text(data.top_label, 'الخامة'), hint: text(data.top_hint, 'أول ما تشمّه — تتلاشى خلال ٣٠ دقيقة'), notes: parsed ? parsed.top : splitList(text(data.top)), about: text(data.top_text) },
-    { key: 'heart', label: text(data.heart_label, 'القَصّة'), hint: text(data.heart_hint, 'روح العطر — تبقى ساعات'), notes: parsed ? parsed.heart : splitList(text(data.heart)), about: text(data.heart_text) },
-    { key: 'base', label: text(data.base_label, 'العناية'), hint: text(data.base_hint, 'الأثر الذي يبقى بعد رحيلك'), notes: parsed ? parsed.base : splitList(text(data.base)), about: text(data.base_text) },
+    { key: 'top', label: text(data.top_label, 'الخامة'), hint: text(data.top_hint, 'أقمشة مختارة تمنحكِ الراحة والأناقة'), notes: parsed ? parsed.top : splitList(text(data.top)), about: text(data.top_text) },
+    { key: 'heart', label: text(data.heart_label, 'القَصّة'), hint: text(data.heart_hint, 'تصميم يمنحكِ حرية الحركة وإطلالة متناسقة'), notes: parsed ? parsed.heart : splitList(text(data.heart)), about: text(data.heart_text) },
+    { key: 'base', label: text(data.base_label, 'العناية'), hint: text(data.base_hint, 'تعليمات تحافظ على القماش ولونه'), notes: parsed ? parsed.base : splitList(text(data.base)), about: text(data.base_text) },
   ].filter((tier) => tier.notes.length);
   const [active, setActive] = useState(0);
   const { state, add } = useAdd();
@@ -54,7 +54,7 @@ function NotesSpotlight({ data }: { data: Bag }) {
   const href = hrefOf(live.__url, productUrl(product as never));
   if (!name || !href) return null;
   const price = { price: live.__price, old: live.__old };
-  const conc = concentrationOf(name, plainText(product.description))?.label ?? '';
+  const conc = parsed?.top[0] ?? '';
   const longevity = parsed ? parsed.longevity : num(data.longevity, 0, 0, 5);
   const sillage = parsed ? parsed.sillage : num(data.sillage, 0, 0, 5);
   const occasions = parsed ? parsed.occasions : splitList(text(data.occasions));
@@ -100,17 +100,17 @@ function NotesSpotlight({ data }: { data: Bag }) {
             <dl className="pf-notes__meters">
               {longevity ? (
                 <div>
-                  <dt>{text(data.longevity_label, 'الثبات')}</dt>
+                  <dt>{text(data.longevity_label, 'ثقل القماش')}</dt>
                   <dd>
-                    <Dots value={longevity} label={text(data.longevity_label, 'الثبات')} />
+                    <Dots value={longevity} label={text(data.longevity_label, 'ثقل القماش')} />
                   </dd>
                 </div>
               ) : null}
               {sillage ? (
                 <div>
-                  <dt>{text(data.sillage_label, 'الفوحان')}</dt>
+                  <dt>{text(data.sillage_label, 'الانسيابية')}</dt>
                   <dd>
-                    <Dots value={sillage} label={text(data.sillage_label, 'الفوحان')} />
+                    <Dots value={sillage} label={text(data.sillage_label, 'الانسيابية')} />
                   </dd>
                 </div>
               ) : null}
@@ -128,10 +128,10 @@ function NotesSpotlight({ data }: { data: Bag }) {
                 {state.notes === 'done' ? '✓ أضيف للسلة' : text(data.button, 'أضف للسلة')}
               </button>
             ) : (
-              <Cta href={href}>{text(data.button, 'تسوّق العطر')}</Cta>
+              <Cta href={href}>{text(data.button, 'تسوّقي القطعة')}</Cta>
             )}
             <Cta href={href} className="pf-link">
-              {text(data.more_text, 'تفاصيل العطر')} ←
+              {text(data.more_text, 'تفاصيل القطعة')} ←
             </Cta>
           </div>
         </div>
@@ -207,12 +207,12 @@ function FamilyFilter({ data }: { data: Bag }) {
             return <PerfumeCard key={key} item={item} index={index} opts={opts} onAdd={add} state={state[key]} />;
           })
         ) : (
-          <p className="pf-filter__empty">{query.isLoading ? '…' : text(data.empty_text, 'لا توجد منتجات في هذه العائلة حاليًا.')}</p>
+          <p className="pf-filter__empty">{query.isLoading ? '…' : text(data.empty_text, 'لا توجد منتجات في هذا القسم حاليًا.')}</p>
         )}
       </div>
       <div className="pf-filter__more">
         <Cta href={cell(tab, 'url') || (keyword ? labelHref(keyword, categories) : text(data.all_url))} className="pf-link">
-          {text(data.more_text, 'عرض المزيد من هذه العائلة')} ←
+          {text(data.more_text, 'عرض المزيد من هذا القسم')} ←
         </Cta>
       </div>
     </Reveal>
@@ -236,7 +236,7 @@ function Intensity({ data }: { data: Bag }) {
         const conc = concentrationOf(cell(item, 'name'), desc)?.code ?? '';
         const defaultInt = conc === 'Oud' || conc === 'Extrait' || conc === 'Oil' || conc === 'Bakhoor' ? 4 : conc === 'EDP' ? 4 : 3;
         const defaultLon = conc === 'Oud' || conc === 'Extrait' || conc === 'Oil' ? 5 : conc === 'EDP' || conc === 'Bakhoor' ? 4 : 3;
-        const defaultHours = defaultLon >= 5 ? '10+ ساعات' : defaultLon === 4 ? '8 ساعات' : '6 ساعات';
+        const defaultHours = defaultLon >= 5 ? 'ثقيل جدًا' : defaultLon === 4 ? 'ثقيل' : 'متوسط الثقل';
         return {
           item,
           index,
@@ -250,7 +250,7 @@ function Intensity({ data }: { data: Bag }) {
   );
   const sorted = sort ? [...scored].sort((a, b) => b[sort] - a[sort]) : scored;
   if (!scored.length) return null;
-  const scale = splitList(text(data.scale, 'ناعم، هادئ، متوازن، قوي، فوّاح'));
+  const scale = splitList(text(data.scale, 'متماسك، قليل الانسيابية، متوازن، انسيابي، انسيابي جدًا'));
   return (
     <Reveal className={`pf-sec pf-intensity pf-tone--${text(data.tone, 'light')}`}>
       <div className="pf-intensity__in">
@@ -263,10 +263,10 @@ function Intensity({ data }: { data: Bag }) {
             <div className="pf-intensity__sort" role="group" aria-label={text(data.sort_label, 'ترتيب')}>
               <span>{text(data.sort_label, 'رتّب حسب')}</span>
               <button type="button" aria-pressed={sort === 'intensity'} className={sort === 'intensity' ? 'on' : undefined} onClick={() => setSort(sort === 'intensity' ? '' : 'intensity')}>
-                {text(data.intensity_label, 'القوة')}
+                {text(data.intensity_label, 'الانسيابية')}
               </button>
               <button type="button" aria-pressed={sort === 'longevity'} className={sort === 'longevity' ? 'on' : undefined} onClick={() => setSort(sort === 'longevity' ? '' : 'longevity')}>
-                {text(data.longevity_label, 'الثبات')}
+                {text(data.longevity_label, 'ثقل القماش')}
               </button>
             </div>
           }
@@ -291,14 +291,14 @@ function Intensity({ data }: { data: Bag }) {
                 </div>
                 <div className="pf-intensity__bar" style={{ ['--pf-level' as string]: intensity / 5 }}>
                   <div className="pf-intensity__bar-head">
-                    <span>{text(data.intensity_label, 'القوة')}</span>
+                    <span>{text(data.intensity_label, 'الانسيابية')}</span>
                     <em>{scale[Math.max(0, Math.min(scale.length - 1, Math.round((intensity / 5) * scale.length) - 1))] ?? ''}</em>
                   </div>
                   <i />
                 </div>
                 <div className="pf-intensity__bar pf-intensity__bar--lon" style={{ ['--pf-level' as string]: longevity / 5 }}>
                   <div className="pf-intensity__bar-head">
-                    <span>{text(data.longevity_label, 'الثبات')}</span>
+                    <span>{text(data.longevity_label, 'ثقل القماش')}</span>
                     <em>{hours}</em>
                   </div>
                   <i />
@@ -394,7 +394,7 @@ function Occasions({ data }: { data: Bag }) {
             {cell(row, 'text') ? <p>{cell(row, 'text')}</p> : null}
             {families.length ? (
               <p className="pf-occ__fams">
-                <span>{text(data.families_label, 'عائلات تناسبها')}</span>
+                <span>{text(data.families_label, 'أقمشة تناسبها')}</span>
                 {families.map((fam) => (
                   <a key={fam} href={labelHref(fam, categories) || undefined}>
                     {fam}
@@ -404,12 +404,12 @@ function Occasions({ data }: { data: Bag }) {
             ) : null}
             {cell(row, 'tip') ? (
               <p className="pf-occ__tip">
-                <b>{text(data.tip_label, 'نصيحة وقار')}</b> {cell(row, 'tip')}
+                <b>{text(data.tip_label, 'نصيحة ديباج')}</b> {cell(row, 'tip')}
               </p>
             ) : null}
             {flag(data.show_picks, true) ? <OccasionPicks keyword={cell(row, 'keyword') || cell(row, 'name')} fallback={picks} limit={num(data.picks, 3, 1, 4)} /> : null}
             <Cta href={categoryHref(cell(row, 'url'), cell(row, 'keyword') || cell(row, 'name'), categories, active)} className="pf-link">
-              {text(data.more_text, 'تسوّق عطور المناسبة')} ←
+              {text(data.more_text, 'تسوّقي أزياء المناسبة')} ←
             </Cta>
           </div>
         </article>

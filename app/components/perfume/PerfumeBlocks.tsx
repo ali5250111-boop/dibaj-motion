@@ -24,7 +24,7 @@ import {
   useBoundItems,
   type BoundItem,
 } from '../../lib/store-bind';
-import { concentrationOf, parseFragrance, plainText, pricePerUnit, sizeOf, splitList } from './fragrance';
+import { parseFragrance, plainText, pricePerUnit, sizeOf, splitList } from './fragrance';
 import { linkCategoryCards, useStoreCategories, viewAllHref } from '../../lib/store-categories';
 import { showcase } from './showcase';
 import { PLUS_BLOCKS } from './PerfumePlus';
@@ -155,9 +155,9 @@ export function PerfumeCard({ item, index, opts, onAdd, state }: { item: Bag; in
   const id = itemId(item) ?? (item as BoundItem).__productId;
   const product = ((item as BoundItem).__product ?? {}) as unknown as Bag;
   const desc = plainText(product.description ?? product.subtitle ?? '');
-  const conc = cell(item, 'concentration') || concentrationOf(name, desc)?.code || '';
   const size = cell(item, 'size') ? sizeOf(cell(item, 'size')) : sizeOf(name, desc);
   const profile = parseFragrance(product.description);
+  const conc = cell(item, 'concentration') || profile?.top[0] || '';
   const notes = (cell(item, 'notes') ? splitList(cell(item, 'notes')) : profile ? [...profile.top, ...profile.heart, ...profile.base] : []).slice(0, 3);
   const price = cell(item, 'price');
   const old = cell(item, 'old');
@@ -392,7 +392,7 @@ function GiftBuilder({ data }: { data: Bag }) {
   const discount = Number(text(data.discount, '10')) || 0;
   const [box, setBox] = useState(0);
   const [picked, setPicked] = useState<number[]>([]);
-  const [message, setMessage] = useState(text(data.message, 'إليك عطرًا يشبهك'));
+  const [message, setMessage] = useState(text(data.message, 'إليكِ قطعة أنيقة تشبهكِ'));
   const [status, setStatus] = useState<'' | 'busy' | 'done'>('');
   const money = useMoney();
   if (!catalog.length) return null;
@@ -423,7 +423,7 @@ function GiftBuilder({ data }: { data: Bag }) {
         </div>
         <div className="pf-gift__panel">
           <h3 className="pf-gift__h">
-            <i>1</i> {text(data.step_box, 'اختر لون الصندوق')}
+            <i>1</i> {text(data.step_box, 'اختاري لون الصندوق')}
           </h3>
           <div className="pf-gift__boxes" role="radiogroup">
             {boxes.map((row, index) => (
@@ -443,7 +443,7 @@ function GiftBuilder({ data }: { data: Bag }) {
             ))}
           </div>
           <h3 className="pf-gift__h">
-            <i>2</i> {text(data.step_items, 'اختر حتى')} {max} {text(data.items_word, 'عطور')}
+            <i>2</i> {text(data.step_items, 'اختاري حتى')} {max} {text(data.items_word, 'قطع')}
           </h3>
           <ul className="pf-gift__picks">
             {catalog.map((item, index) => (
@@ -457,9 +457,9 @@ function GiftBuilder({ data }: { data: Bag }) {
             ))}
           </ul>
           <h3 className="pf-gift__h">
-            <i>3</i> {text(data.step_message, 'اكتب رسالة البطاقة')}
+            <i>3</i> {text(data.step_message, 'اكتبي رسالة البطاقة')}
           </h3>
-          <textarea className="pf-gift__msg" maxLength={120} value={message} onChange={(event) => setMessage(event.target.value)} aria-label={text(data.step_message, 'اكتب رسالة البطاقة')} />
+          <textarea className="pf-gift__msg" maxLength={120} value={message} onChange={(event) => setMessage(event.target.value)} aria-label={text(data.step_message, 'اكتبي رسالة البطاقة')} />
           <div className="pf-gift__sum">
             <p>
               {chosen.length ? (
@@ -468,7 +468,7 @@ function GiftBuilder({ data }: { data: Bag }) {
                   {active ? <em>خصم {discount}%</em> : discount ? <small>أضف {Math.max(0, min - chosen.length)} لتفعيل خصم {discount}%</small> : null}
                 </>
               ) : (
-                <small>{text(data.empty_hint, 'اختر العطور التي تريدها في الصندوق')}</small>
+                <small>{text(data.empty_hint, 'اختاري القطع التي تريدينها في الصندوق')}</small>
               )}
             </p>
             <button type="button" className="pf-btn pf-btn--gold" disabled={!chosen.length || status === 'busy'} onClick={submit}>
@@ -512,10 +512,10 @@ function Samples({ data }: { data: Bag }) {
             {text(data.price_label) ? <b className="pf-samples__price">{text(data.price_label)}</b> : null}
             {sampleId ? (
               <button type="button" className="pf-btn" onClick={() => add('sample', [sampleId], href)}>
-                {state.sample === 'done' ? '✓ أضيفت للسلة' : text(data.button, 'اطلب مجموعة العينات')}
+                {state.sample === 'done' ? '✓ أضيفت للسلة' : text(data.button, 'اكتشفي الأزياء المناسبة')}
               </button>
             ) : (
-              <Cta href={href}>{text(data.button, 'اطلب مجموعة العينات')}</Cta>
+              <Cta href={href}>{text(data.button, 'اكتشفي الأزياء المناسبة')}</Cta>
             )}
           </div>
         </div>
